@@ -1,0 +1,1001 @@
+source,platform,product_code,name,price,price_old,discount_amount,discount_pct,badge,out_of_stock,url
+Steam,PC,2272360,"Warhammer 40,000: Dawn of War IV",49.99,,,,,,https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
+Steam,PC,4262460,ROB RUN,0.0,,,,,,https://store.steampowered.com/app/4262460/ROB_RUN/
+Steam,PC,2767030,Marvel Rivals,0.0,,,,,,https://store.steampowered.com/app/2767030/Marvel_Rivals/
+Steam,PC,359550,Tom Clancy's Rainbow Six Siege,8.99,,,,,,https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/
+Steam,PC,1407200,World of Tanks,0.0,,,,,,https://store.steampowered.com/app/1407200/World_of_Tanks/
+Steam,PC,4080220,EA SPORTS FC™ 27,35.99,89.99,54.0,60.0,,,https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/
+Steam,PC,730,Counter-Strike 2,11.09,,,,,,https://store.steampowered.com/app/730/CounterStrike_2/
+Steam,PC,5275590,Dirt Town,16.23,20.29,4.06,20.0,,,https://store.steampowered.com/app/5275590/Dirt_Town/
+Steam,PC,1091500,Cyberpunk 2077,14.99,49.99,35.0,70.0,,,https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+Steam,PC,4530370,Football Manager 27,49.99,,,,,,https://store.steampowered.com/app/4530370/Football_Manager_27/
+Steam,PC,1174180,Red Dead Redemption 2,14.99,59.99,45.0,75.0,,,https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/
+Steam,PC,1752080,HUNGER,29.65,32.95,3.3,10.0,,,https://store.steampowered.com/app/1752080/HUNGER/
+Steam,PC,1172470,Apex Legends™,0.0,,,,,,https://store.steampowered.com/app/1172470/Apex_Legends/
+Steam,PC,552990,World of Warships,0.0,,,,,,https://store.steampowered.com/app/552990/World_of_Warships/
+Steam,PC,252490,Rust,34.99,,,,,,https://store.steampowered.com/app/252490/Rust/
+Steam,PC,3393110,AION 2,0.0,,,,,,https://store.steampowered.com/app/3393110/AION_2/
+Steam,PC,230410,Warframe,0.0,,,,,,https://store.steampowered.com/app/230410/Warframe/
+Steam,PC,3768760,007 First Light,29.99,59.99,30.0,50.0,,,https://store.steampowered.com/app/3768760/007_First_Light/
+Steam,PC,4084710,Rayman Legends Retold,34.99,,,,,,https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/
+Steam,PC,381210,Dead by Daylight,6.87,17.19,10.32,60.0,,,https://store.steampowered.com/app/381210/Dead_by_Daylight/
+Steam,PC,570,Dota 2,0.0,,,,,,https://store.steampowered.com/app/570/Dota_2/
+Steam,PC,236390,War Thunder,0.0,,,,,,https://store.steampowered.com/app/236390/War_Thunder/
+Steam,PC,1144200,Ready or Not,44.99,,,,,,https://store.steampowered.com/app/1144200/Ready_or_Not/
+Steam,PC,3764200,Resident Evil Requiem,34.19,59.99,25.8,43.0,,,https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/
+Steam,PC,3240220,Grand Theft Auto V Enhanced,19.79,44.99,25.2,56.0,,,https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/
+Steam,PC,4162040,Zenless Zone Zero,0.0,,,,,,https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/
+Steam,PC,1449850,Yu-Gi-Oh! Master Duel,0.0,,,,,,https://store.steampowered.com/app/1449850/YuGiOh_Master_Duel/
+Steam,PC,3357650,PRAGMATA,32.99,49.99,17.0,34.0,,,https://store.steampowered.com/app/3357650/PRAGMATA/
+Steam,PC,3219030,Planet Zoo 2,31.99,39.99,8.0,20.0,,,https://store.steampowered.com/app/3219030/Planet_Zoo_2/
+Steam,PC,4435490,Call of Duty®: Modern Warfare® 4,59.99,,,,,,https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/
+Steam,PC,602960,Barotrauma,14.99,29.99,15.0,50.0,,,https://store.steampowered.com/app/602960/Barotrauma/
+Steam,PC,4200960,Thief: The Dark Project Remastered,24.99,,,,,,https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/
+Steam,PC,5279840,SCRAPSCRAP,5.19,6.49,1.3,20.0,,,https://store.steampowered.com/app/5279840/SCRAPSCRAP/
+Steam,PC,2947440,SILENT HILL f,15.39,54.98,39.59,72.0,,,https://store.steampowered.com/app/2947440/SILENT_HILL_f/
+Steam,PC,2357570,Overwatch®,0.0,,,,,,https://store.steampowered.com/app/2357570/Overwatch/
+Steam,PC,5427110,Lost Bitcoin,5.19,6.49,1.3,20.0,,,https://store.steampowered.com/app/5427110/Lost_Bitcoin/
+Steam,PC,949230,Cities: Skylines II,41.99,,,,,,https://store.steampowered.com/app/949230/Cities_Skylines_II/
+Steam,PC,2958130,Jurassic World Evolution 3,24.99,49.99,25.0,50.0,,,https://store.steampowered.com/app/2958130/Jurassic_World_Evolution_3/
+Steam,PC,227300,Euro Truck Simulator 2,16.99,,,,,,https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/
+Steam,PC,3161310,Hela: of Mice & Magic,21.24,24.99,3.75,15.0,,,https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/
+Steam,PC,3788110,DungeonBox,18.26,20.29,2.03,10.0,,,https://store.steampowered.com/app/3788110/DungeonBox/
+Steam,PC,39210,FINAL FANTASY XIV Online,9.99,,,,,,https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/
+Steam,PC,2694490,Path of Exile 2,0.0,,,,,,https://store.steampowered.com/app/2694490/Path_of_Exile_2/
+Steam,PC,281990,Stellaris,12.59,41.99,29.4,70.0,,,https://store.steampowered.com/app/281990/Stellaris/
+Steam,PC,2870790,Dumpster Gang,6.79,7.99,1.2,15.0,,,https://store.steampowered.com/app/2870790/Dumpster_Gang/
+Steam,PC,2916700,Attack on Titan 3 / A.O.T. 3,54.99,,,,,,https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/
+Steam,PC,2968420,PowerWash Simulator 2,14.99,19.99,5.0,25.0,,,https://store.steampowered.com/app/2968420/PowerWash_Simulator_2/
+Steam,PC,1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,29.99,49.99,20.0,40.0,,,https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/
+Steam,PC,4019220,Dressmaker,10.88,13.6,2.72,20.0,,,https://store.steampowered.com/app/4019220/Dressmaker/
+Steam,PC,1962663,Call of Duty®: Warzone™,0.0,,,,,,https://store.steampowered.com/app/1962663/Call_of_Duty_Warzone/
+Steam,PC,2054970,Dragon's Dogma 2,26.24,34.99,8.75,25.0,,,https://store.steampowered.com/app/2054970/Dragons_Dogma_2/
+Steam,PC,4678800,Train Sim World® 7,33.74,44.99,11.25,25.0,,,https://store.steampowered.com/app/4678800/Train_Sim_World_7/
+Steam,PC,546560,Half-Life: Alyx,12.12,48.49,36.37,75.0,,,https://store.steampowered.com/app/546560/HalfLife_Alyx/
+Steam,PC,2001120,Split Fiction,23.99,39.99,16.0,40.0,,,https://store.steampowered.com/app/2001120/Split_Fiction/
+Steam,PC,3224770,Umamusume: Pretty Derby,0.0,,,,,,https://store.steampowered.com/app/3224770/Umamusume_Pretty_Derby/
+Steam,PC,1151340,Fallout 76,6.99,34.99,28.0,80.0,,,https://store.steampowered.com/app/1151340/Fallout_76/
+Steam,PC,1172710,Dune: Awakening,20.99,41.99,21.0,50.0,,,https://store.steampowered.com/app/1172710/Dune_Awakening/
+Steam,PC,1962700,Subnautica 2,25.99,,,,,,https://store.steampowered.com/app/1962700/Subnautica_2/
+Steam,PC,2246340,Monster Hunter Wilds,26.24,92.95,66.71,71.8,,,https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/
+Steam,PC,5527800,No Asteroids,5.19,6.49,1.3,20.0,,,https://store.steampowered.com/app/5527800/No_Asteroids/
+Steam,PC,526870,Satisfactory,23.45,33.5,10.05,30.0,,,https://store.steampowered.com/app/526870/Satisfactory/
+Steam,PC,1361210,"Warhammer 40,000: Darktide",8.24,32.99,24.75,75.0,,,https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/
+Steam,PC,5152560,Quadrillion Carrots,3.81,4.49,0.68,15.1,,,https://store.steampowered.com/app/5152560/Quadrillion_Carrots/
+Steam,PC,1799840,Queen's Domain,15.99,,,,,,https://store.steampowered.com/app/1799840/Queens_Domain/
+Steam,PC,2139460,Once Human,0.0,,,,,,https://store.steampowered.com/app/2139460/Once_Human/
+Steam,PC,5335510,Moon Sweepers,7.99,,,,,,https://store.steampowered.com/app/5335510/Moon_Sweepers/
+Steam,PC,438100,VRChat,0.0,,,,,,https://store.steampowered.com/app/438100/VRChat/
+Steam,PC,1158310,Crusader Kings III,41.99,,,,,,https://store.steampowered.com/app/1158310/Crusader_Kings_III/
+Steam,PC,1190970,House Flipper 2,17.86,32.49,14.63,45.0,,,https://store.steampowered.com/app/1190970/House_Flipper_2/
+Steam,PC,4078430,STAR WARS: Galactic Racer™,39.99,49.99,10.0,20.0,,,https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/
+Steam,PC,1466060,Tainted Grail: The Fall of Avalon,18.99,37.99,19.0,50.0,,,https://store.steampowered.com/app/1466060/Tainted_Grail_The_Fall_of_Avalon/
+Steam,PC,221100,DayZ,17.99,39.99,22.0,55.0,,,https://store.steampowered.com/app/221100/DayZ/
+Steam,PC,578080,PUBG: BATTLEGROUNDS,0.0,,,,,,https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/
+Steam,PC,548430,Deep Rock Galactic,7.49,24.99,17.5,70.0,,,https://store.steampowered.com/app/548430/Deep_Rock_Galactic/
+Steam,PC,1203620,Enshrouded,34.99,,,,,,https://store.steampowered.com/app/1203620/Enshrouded/
+Steam,PC,5185890,Zombies Aren't Real,6.99,,,,,,https://store.steampowered.com/app/5185890/Zombies_Arent_Real/
+Steam,PC,2406770,Bodycam,29.5,,,,,,https://store.steampowered.com/app/2406770/Bodycam/
+Steam,PC,2050650,Resident Evil 4,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/2050650/Resident_Evil_4/
+Steam,PC,2399420,Le Mans Ultimate,18.14,32.99,14.85,45.0,,,https://store.steampowered.com/app/2399420/Le_Mans_Ultimate/
+Steam,PC,2592160,Dispatch,19.99,24.99,5.0,20.0,,,https://store.steampowered.com/app/2592160/Dispatch/
+Steam,PC,440,Team Fortress 2,0.0,,,,,,https://store.steampowered.com/app/440/Team_Fortress_2/
+Steam,PC,1222670,The Sims™ 4,0.0,,,,,,https://store.steampowered.com/app/1222670/The_Sims_4/
+Steam,PC,1623730,Palworld,17.49,24.99,7.5,30.0,,,https://store.steampowered.com/app/1623730/Palworld/
+Steam,PC,1401590,Disney Dreamlight Valley,33.49,,,,,,https://store.steampowered.com/app/1401590/Disney_Dreamlight_Valley/
+Steam,PC,4356430,NBA 2K27,34.99,,,,,,https://store.steampowered.com/app/4356430/NBA_2K27/
+Steam,PC,4018610,A Game About Digging A Hole™ Together,4.99,,,,,,https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/
+Steam,PC,960090,Bloons TD 6,2.35,11.79,9.44,80.1,,,https://store.steampowered.com/app/960090/Bloons_TD_6/
+Steam,PC,394360,Hearts of Iron IV,41.99,,,,,,https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
+Steam,PC,2668510,Red Dead Redemption,39.99,99.98,59.99,60.0,,,https://store.steampowered.com/app/2668510/Red_Dead_Redemption/
+Steam,PC,3751260,The Blood of Dawnwalker,47.99,59.99,12.0,20.0,,,https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/
+Steam,PC,3224600,Am I Nima,13.04,14.49,1.45,10.0,,,https://store.steampowered.com/app/3224600/Am_I_Nima/
+Steam,PC,2183900,"Warhammer 40,000: Space Marine 2",54.99,,,,,,https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/
+Steam,PC,2537590,Microsoft Flight Simulator 2024,69.99,,,,,,https://store.steampowered.com/app/2537590/Microsoft_Flight_Simulator_2024/
+Steam,PC,4504970,AetherCycle,9.91,12.39,2.48,20.0,,,https://store.steampowered.com/app/4504970/AetherCycle/
+Steam,PC,1245620,ELDEN RING,49.99,,,,,,https://store.steampowered.com/app/1245620/ELDEN_RING/
+Steam,PC,2868840,Slay the Spire 2,19.99,,,,,,https://store.steampowered.com/app/2868840/Slay_the_Spire_2/
+Steam,PC,1142710,Total War: WARHAMMER III,49.99,,,,,,https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/
+Steam,PC,990080,Hogwarts Legacy,4.99,49.99,45.0,90.0,,,https://store.steampowered.com/app/990080/Hogwarts_Legacy/
+Steam,PC,5472080,SHRED A BILLION,4.55,5.69,1.14,20.0,,,https://store.steampowered.com/app/5472080/SHRED_A_BILLION/
+Steam,PC,2101960,Cronos: The New Dawn,24.99,49.99,25.0,50.0,,,https://store.steampowered.com/app/2101960/Cronos_The_New_Dawn/
+Steam,PC,2124490,SILENT HILL 2,16.79,59.99,43.2,72.0,,,https://store.steampowered.com/app/2124490/SILENT_HILL_2/
+Steam,PC,1867240,WARDOGS,36.99,,,,,,https://store.steampowered.com/app/1867240/WARDOGS/
+Steam,PC,553850,HELLDIVERS™ 2,34.99,,,,,,https://store.steampowered.com/app/553850/HELLDIVERS_2/
+Steam,PC,3513350,Wuthering Waves,0.0,,,,,,https://store.steampowered.com/app/3513350/Wuthering_Waves/
+Steam,PC,4115450,Phantom Blade Zero,49.99,,,,,,https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/
+Steam,PC,1481170,ZEPHON,10.49,34.99,24.5,70.0,,,https://store.steampowered.com/app/1481170/ZEPHON/
+Steam,PC,4126040,Aniimo,0.0,,,,,,https://store.steampowered.com/app/4126040/Aniimo/
+Steam,PC,2288340,ACE COMBAT 8: WINGS OF THEVE,54.99,,,,,,https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/
+Steam,PC,3564740,Where Winds Meet,0.0,,,,,,https://store.steampowered.com/app/3564740/Where_Winds_Meet/
+Steam,PC,2399830,ARK: Survival Ascended,37.99,,,,,,https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/
+Steam,PC,2688950,Planet Coaster 2,11.99,39.99,28.0,70.0,,,https://store.steampowered.com/app/2688950/Planet_Coaster_2/
+Steam,PC,3164500,Schedule I,16.75,,,,,,https://store.steampowered.com/app/3164500/Schedule_I/
+Steam,PC,3321460,Crimson Desert Enhanced,54.99,,,,,,https://store.steampowered.com/app/3321460/Crimson_Desert_Enhanced/
+Steam,PC,529340,Victoria 3,12.59,41.99,29.4,70.0,,,https://store.steampowered.com/app/529340/Victoria_3/
+Steam,PC,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,16.99,,,,,,https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/
+Steam,PC,284160,BeamNG.drive,19.2,,,,,,https://store.steampowered.com/app/284160/BeamNGdrive/
+Steam,PC,2073850,THE FINALS,34.99,,,,,,https://store.steampowered.com/app/2073850/THE_FINALS/
+Steam,PC,3681610,DRAGON QUEST MONSTERS: The Withered World,49.99,,,,,,https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/
+Steam,PC,2221490,Tom Clancy’s The Division® 2,24.99,,,,,,https://store.steampowered.com/app/2221490/Tom_Clancys_The_Division_2/
+Steam,PC,1973530,Limbus Company,0.0,,,,,,https://store.steampowered.com/app/1973530/Limbus_Company/
+Steam,PC,294100,RimWorld,28.49,,,,,,https://store.steampowered.com/app/294100/RimWorld/
+Steam,PC,374320,DARK SOULS™ III,19.99,39.99,20.0,50.0,,,https://store.steampowered.com/app/374320/DARK_SOULS_III/
+Steam,PC,1110100,Power Rangers: Battle for the Grid,16.75,,,,,,https://store.steampowered.com/app/1110100/Power_Rangers_Battle_for_the_Grid/
+Steam,PC,2495100,Hello Kitty Island Adventure,17.99,35.99,18.0,50.0,,,https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/
+Steam,PC,1086940,Baldur's Gate 3,49.99,,,,,,https://store.steampowered.com/app/1086940/Baldurs_Gate_3/
+Steam,PC,2417610,METAL GEAR SOLID Δ: SNAKE EATER,26.98,44.98,18.0,40.0,,,https://store.steampowered.com/app/2417610/METAL_GEAR_SOLID_Δ_SNAKE_EATER/
+Steam,PC,1286830,STAR WARS™: The Old Republic™,0.0,,,,,,https://store.steampowered.com/app/1286830/STAR_WARS_The_Old_Republic/
+Steam,PC,108600,Project Zomboid,22.49,,,,,,https://store.steampowered.com/app/108600/Project_Zomboid/
+Steam,PC,4461460,Fantasy Blacksmith Simulator,8.91,10.49,1.58,15.1,,,https://store.steampowered.com/app/4461460/Fantasy_Blacksmith_Simulator/
+Steam,PC,305620,The Long Dark,3.99,15.99,12.0,75.0,,,https://store.steampowered.com/app/305620/The_Long_Dark/
+Steam,PC,1371980,No Rest for the Wicked,24.49,34.99,10.5,30.0,,,https://store.steampowered.com/app/1371980/No_Rest_for_the_Wicked/
+Steam,PC,3669870,CONTROL Resonant,47.99,59.99,12.0,20.0,,,https://store.steampowered.com/app/3669870/CONTROL_Resonant/
+Steam,PC,4653750,The Brave Few,16.23,20.29,4.06,20.0,,,https://store.steampowered.com/app/4653750/The_Brave_Few/
+Steam,PC,3859630,METAL GEAR SOLID: MASTER COLLECTION Vol.2,35.98,44.98,9.0,20.0,,,https://store.steampowered.com/app/3859630/METAL_GEAR_SOLID_MASTER_COLLECTION_Vol2/
+Steam,PC,582660,Black Desert,8.99,,,,,,https://store.steampowered.com/app/582660/Black_Desert/
+Steam,PC,1085660,Destiny 2,0.0,,,,,,https://store.steampowered.com/app/1085660/Destiny_2/
+Steam,PC,376210,The Isle,16.75,,,,,,https://store.steampowered.com/app/376210/The_Isle/
+Steam,PC,2638890,Onimusha: Way of the Sword,47.99,59.99,12.0,20.0,,,https://store.steampowered.com/app/2638890/Onimusha_Way_of_the_Sword/
+Steam,PC,4954910,Scam With Your Friends,7.27,9.09,1.82,20.0,,,https://store.steampowered.com/app/4954910/Scam_With_Your_Friends/
+Steam,PC,4493130,Ski-E-O! Ski Resort Tycoon,15.99,,,,,,https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/
+Steam,PC,3164330,Infinity Nikki,0.0,,,,,,https://store.steampowered.com/app/3164330/Infinity_Nikki/
+Steam,PC,2124120,SULFUR,19.6,29.09,9.49,32.6,,,https://store.steampowered.com/app/2124120/SULFUR/
+Steam,PC,3556750,"Warhammer 40,000: Dawn of War - Definitive Edition",15.59,23.99,8.4,35.0,,,https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War_Definitive_Edition/
+Steam,PC,3218350,Melvor Idle 2: A RuneScape Adventure,12.99,,,,,,https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/
+Steam,PC,2254990,Permafrost,17.59,26.58,8.99,33.8,,,https://store.steampowered.com/app/2254990/Permafrost/
+Steam,PC,632360,Risk of Rain 2,19.99,,,,,,https://store.steampowered.com/app/632360/Risk_of_Rain_2/
+Steam,PC,292030,The Witcher 3: Wild Hunt — Remastered,15.99,39.99,24.0,60.0,,,https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/
+Steam,PC,1209970,Blind Descent,10.79,11.99,1.2,10.0,,,https://store.steampowered.com/app/1209970/Blind_Descent/
+Steam,PC,3932890,Escape from Tarkov,43.99,,,,,,https://store.steampowered.com/app/3932890/Escape_from_Tarkov/
+Steam,PC,1374490,RuneScape: Dragonwilds,24.99,,,,,,https://store.steampowered.com/app/1374490/RuneScape_Dragonwilds/
+Steam,PC,413150,Stardew Valley,10.99,,,,,,https://store.steampowered.com/app/413150/Stardew_Valley/
+Steam,PC,9900,Star Trek Online,0.0,,,,,,https://store.steampowered.com/app/9900/Star_Trek_Online/
+Steam,PC,518790,theHunter: Call of the Wild™,2.51,16.75,14.24,85.0,,,https://store.steampowered.com/app/518790/theHunter_Call_of_the_Wild/
+Steam,PC,5537490,Darts Player Simulator,14.39,15.99,1.6,10.0,,,https://store.steampowered.com/app/5537490/Darts_Player_Simulator/
+Steam,PC,1478500,Big Walk,15.99,,,,,,https://store.steampowered.com/app/1478500/Big_Walk/
+Steam,PC,739630,Phasmophobia,11.19,15.99,4.8,30.0,,,https://store.steampowered.com/app/739630/Phasmophobia/
+Steam,PC,813780,Age of Empires II: Definitive Edition,25.99,,,,,,https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/
+Steam,PC,1903340,Clair Obscur: Expedition 33,39.99,49.99,10.0,20.0,,,https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/
+Steam,PC,690830,Foundation,17.7,29.5,11.8,40.0,,,https://store.steampowered.com/app/690830/Foundation/
+Steam,PC,1196590,Resident Evil Village,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/1196590/Resident_Evil_Village/
+Steam,PC,753640,Outer Wilds,9.99,19.99,10.0,50.0,,,https://store.steampowered.com/app/753640/Outer_Wilds/
+Steam,PC,4452700,STAGE TOUR,31.49,34.99,3.5,10.0,,,https://store.steampowered.com/app/4452700/STAGE_TOUR/
+Steam,PC,2344520,Diablo® IV,41.99,,,,,,https://store.steampowered.com/app/2344520/Diablo_IV/
+Steam,PC,2333000,Silver Pines,17.59,33.98,16.39,48.2,,,https://store.steampowered.com/app/2333000/Silver_Pines/
+Steam,PC,2141910,Magic: The Gathering Arena,0.0,,,,,,https://store.steampowered.com/app/2141910/Magic_The_Gathering_Arena/
+Steam,PC,2057760,Esoteric Ebb,13.43,20.99,7.56,36.0,,,https://store.steampowered.com/app/2057760/Esoteric_Ebb/
+Steam,PC,12210,Grand Theft Auto IV: The Complete Edition,16.99,,,,,,https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/
+Steam,PC,1783560,The Last Caretaker,21.59,26.99,5.4,20.0,,,https://store.steampowered.com/app/1783560/The_Last_Caretaker/
+Steam,PC,3656800,Train Sim World® 6,44.99,,,,,,https://store.steampowered.com/app/3656800/Train_Sim_World_6/
+Steam,PC,266410,iRacing,9.78,,,,,,https://store.steampowered.com/app/266410/iRacing/
+Steam,PC,3717070,WWE 2K26,19.79,59.99,40.2,67.0,,,https://store.steampowered.com/app/3717070/WWE_2K26/
+Steam,PC,2131680,METAL GEAR & METAL GEAR 2: Solid Snake,15.99,,,,,,https://store.steampowered.com/app/2131680/METAL_GEAR_METAL_GEAR_2_Solid_Snake/
+Steam,PC,3883570,Invokyr,8.81,11.75,2.94,25.0,,,https://store.steampowered.com/app/3883570/Invokyr/
+Steam,PC,5228920,Brick by Brick: Tidy Up the Small Town!,4.43,7.15,2.72,38.0,,,https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/
+Steam,PC,2852190,Monster Hunter Stories 3: Twisted Reflection,30.24,54.99,24.75,45.0,,,https://store.steampowered.com/app/2852190/Monster_Hunter_Stories_3_Twisted_Reflection/
+Steam,PC,1659040,HITMAN World of Assassination,2.49,24.99,22.5,90.0,,,https://store.steampowered.com/app/1659040/HITMAN_World_of_Assassination/
+Steam,PC,1332010,Stray,11.99,23.99,12.0,50.0,,,https://store.steampowered.com/app/1332010/Stray/
+Steam,PC,582010,Monster Hunter: World,6.49,24.98,18.49,74.0,,,https://store.steampowered.com/app/582010/Monster_Hunter_World/
+Steam,PC,3527290,PEAK,6.39,,,,,,https://store.steampowered.com/app/3527290/PEAK/
+Steam,PC,1602000,Hotel Architect,18.19,25.99,7.8,30.0,,,https://store.steampowered.com/app/1602000/Hotel_Architect/
+Steam,PC,1284190,The Planet Crafter,9.99,19.99,10.0,50.0,,,https://store.steampowered.com/app/1284190/The_Planet_Crafter/
+Steam,PC,1295660,Sid Meier's Civilization VII,44.99,89.99,45.0,50.0,,,https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/
+Steam,PC,3384600,Professor Layton and the New World of Steam,53.98,,,,,,https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/
+Steam,PC,3645890,GONE Fishing,3.99,7.99,4.0,50.1,,,https://store.steampowered.com/app/3645890/GONE_Fishing/
+Steam,PC,570940,DARK SOULS™: REMASTERED,17.49,34.99,17.5,50.0,,,https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/
+Steam,PC,2456740,inZOI,34.99,,,,,,https://store.steampowered.com/app/2456740/inZOI/
+Steam,PC,1446780,MONSTER HUNTER RISE,6.59,32.98,26.39,80.0,,,https://store.steampowered.com/app/1446780/MONSTER_HUNTER_RISE/
+Steam,PC,4312190,CRACK,6.99,,,,,,https://store.steampowered.com/app/4312190/CRACK/
+Steam,PC,2904000,The Spell Brigade,4.94,10.99,6.05,55.1,,,https://store.steampowered.com/app/2904000/The_Spell_Brigade/
+Steam,PC,238960,Path of Exile,0.0,,,,,,https://store.steampowered.com/app/238960/Path_of_Exile/
+Steam,PC,2073620,Arena Breakout: Infinite,0.0,,,,,,https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/
+Steam,PC,261550,Mount & Blade II: Bannerlord,42.99,,,,,,https://store.steampowered.com/app/261550/Mount_Blade_II_Bannerlord/
+Steam,PC,2769570,Fable,59.99,,,,,,https://store.steampowered.com/app/2769570/Fable/
+Steam,PC,427520,Factorio,30.0,,,,,,https://store.steampowered.com/app/427520/Factorio/
+Steam,PC,703080,Planet Zoo,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/703080/Planet_Zoo/
+Steam,PC,5406740,Corner Cutters,10.53,12.39,1.86,15.0,,,https://store.steampowered.com/app/5406740/Corner_Cutters/
+Steam,PC,2651280,Marvel's Spider-Man 2,49.99,,,,,,https://store.steampowered.com/app/2651280/Marvels_SpiderMan_2/
+Steam,PC,1363080,Manor Lords,22.74,34.99,12.25,35.0,,,https://store.steampowered.com/app/1363080/Manor_Lords/
+Steam,PC,5165390,HOOD,5.19,6.49,1.3,20.0,,,https://store.steampowered.com/app/5165390/HOOD/
+Steam,PC,4001890,How to Fish,6.39,,,,,,https://store.steampowered.com/app/4001890/How_to_Fish/
+Steam,PC,440900,Conan Exiles Enhanced,16.99,33.99,17.0,50.0,,,https://store.steampowered.com/app/440900/Conan_Exiles_Enhanced/
+Steam,PC,4253570,Reshine,7.99,,,,,,https://store.steampowered.com/app/4253570/Reshine/
+Steam,PC,2300320,Farming Simulator 25,21.99,,,,,,https://store.steampowered.com/app/2300320/Farming_Simulator_25/
+Steam,PC,920210,LEGO® Star Wars™: The Skywalker Saga,3.99,39.99,36.0,90.0,,,https://store.steampowered.com/app/920210/LEGO_Star_Wars_The_Skywalker_Saga/
+Steam,PC,1030300,Hollow Knight: Silksong,16.75,,,,,,https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/
+Steam,PC,3124540,Far Far West,15.99,40.98,24.99,61.0,,,https://store.steampowered.com/app/3124540/Far_Far_West/
+Steam,PC,2073250,Rift of the NecroDancer,3.35,16.75,13.4,80.0,,,https://store.steampowered.com/app/2073250/Rift_of_the_NecroDancer/
+Steam,PC,489830,The Elder Scrolls V: Skyrim Special Edition,34.99,,,,,,https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/
+Steam,PC,24010,Train Simulator Classic,24.99,,,,,,https://store.steampowered.com/app/24010/Train_Simulator_Classic/
+Steam,PC,1203220,NARAKA: BLADEPOINT,0.0,,,,,,https://store.steampowered.com/app/1203220/NARAKA_BLADEPOINT/
+Steam,PC,306130,The Elder Scrolls® Online,15.99,,,,,,https://store.steampowered.com/app/306130/The_Elder_Scrolls_Online/
+Steam,PC,211500,RaceRoom Racing Experience,0.0,,,,,,https://store.steampowered.com/app/211500/RaceRoom_Racing_Experience/
+Steam,PC,784150,Workers & Resources: Soviet Republic,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/784150/Workers_Resources_Soviet_Republic/
+Steam,PC,3293260,Waterpark Simulator,7.59,9.99,2.4,24.0,,,https://store.steampowered.com/app/3293260/Waterpark_Simulator/
+Steam,PC,588650,Dead Cells,10.99,21.99,11.0,50.0,,,https://store.steampowered.com/app/588650/Dead_Cells/
+Steam,PC,3241660,R.E.P.O.,7.99,,,,,,https://store.steampowered.com/app/3241660/REPO/
+Steam,PC,3404260,Dead as Disco,15.99,19.99,4.0,20.0,,,https://store.steampowered.com/app/3404260/Dead_as_Disco/
+Steam,PC,2483190,Forza Horizon 6,59.99,,,,,,https://store.steampowered.com/app/2483190/Forza_Horizon_6/
+Steam,PC,1527950,Wartales,8.39,29.99,21.6,72.0,,,https://store.steampowered.com/app/1527950/Wartales/
+Steam,PC,1657630,Slime Rancher 2,13.19,23.99,10.8,45.0,,,https://store.steampowered.com/app/1657630/Slime_Rancher_2/
+Steam,PC,2421750,Gunman Contracts - Stand Alone,18.06,24.09,6.03,25.0,,,https://store.steampowered.com/app/2421750/Gunman_Contracts_Stand_Alone/
+Steam,PC,418370,Resident Evil 7 Biohazard,6.39,15.98,9.59,60.0,,,https://store.steampowered.com/app/418370/Resident_Evil_7_Biohazard/
+Steam,PC,1385380,Across the Obelisk,5.86,16.75,10.89,65.0,,,https://store.steampowered.com/app/1385380/Across_the_Obelisk/
+Steam,PC,3558670,Tomb Raider: Legacy of Atlantis,49.99,,,,,,https://store.steampowered.com/app/3558670/Tomb_Raider_Legacy_of_Atlantis/
+Steam,PC,4990940,PC Store Together,10.59,,,,,,https://store.steampowered.com/app/4990940/PC_Store_Together/
+Steam,PC,881020,Granblue Fantasy: Relink,32.49,49.99,17.5,35.0,,,https://store.steampowered.com/app/881020/Granblue_Fantasy_Relink/
+Steam,PC,2075800,STAR WARS Zero Company™,39.99,,,,,,https://store.steampowered.com/app/2075800/STAR_WARS_Zero_Company/
+Steam,PC,5266240,Potato Please,8.19,,,,,,https://store.steampowered.com/app/5266240/Potato_Please/
+Steam,PC,1808500,ARC Raiders,34.99,,,,,,https://store.steampowered.com/app/1808500/ARC_Raiders/
+Steam,PC,883710,Resident Evil 2,6.99,34.99,28.0,80.0,,,https://store.steampowered.com/app/883710/Resident_Evil_2/
+Steam,PC,1268750,Starship Troopers: Extermination,8.24,24.99,16.75,67.0,,,https://store.steampowered.com/app/1268750/Starship_Troopers_Extermination/
+Steam,PC,5160800,Find The Needle,12.39,,,,,,https://store.steampowered.com/app/5160800/Find_The_Needle/
+Steam,PC,1364780,Street Fighter™ 6,17.49,34.99,17.5,50.0,,,https://store.steampowered.com/app/1364780/Street_Fighter_6/
+Steam,PC,2686630,Voyagers of Nera,14.99,24.99,10.0,40.0,,,https://store.steampowered.com/app/2686630/Voyagers_of_Nera/
+Steam,PC,5575420,Put Out The Sun,6.79,7.99,1.2,15.0,,,https://store.steampowered.com/app/5575420/Put_Out_The_Sun/
+Steam,PC,4025700,Heartopia,0.0,,,,,,https://store.steampowered.com/app/4025700/Heartopia/
+Steam,PC,2201320,Date Everything!,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/2201320/Date_Everything/
+Steam,PC,2186680,"Warhammer 40,000: Rogue Trader",42.99,62.48,19.49,31.2,,,https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/
+Steam,PC,766570,Russian Fishing 4,0.0,,,,,,https://store.steampowered.com/app/766570/Russian_Fishing_4/
+Steam,PC,5133900,Can 'Em All,6.29,,,,,,https://store.steampowered.com/app/5133900/Can_Em_All/
+Steam,PC,1465460,Infection Free Zone,13.99,40.98,26.99,65.9,,,https://store.steampowered.com/app/1465460/Infection_Free_Zone/
+Steam,PC,208650,Batman™: Arkham Knight,3.19,15.99,12.8,80.1,,,https://store.steampowered.com/app/208650/Batman_Arkham_Knight/
+Steam,PC,377160,Fallout 4,15.99,,,,,,https://store.steampowered.com/app/377160/Fallout_4/
+Steam,PC,216150,MapleStory,0.0,,,,,,https://store.steampowered.com/app/216150/MapleStory/
+Steam,PC,1326470,Sons Of The Forest,24.99,,,,,,https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/
+Steam,PC,892970,Valheim,23.49,,,,,,https://store.steampowered.com/app/892970/Valheim/
+Steam,PC,726840,City Game Studio: Your Game Dev Adventure Begins,4.79,15.99,11.2,70.0,,,https://store.steampowered.com/app/726840/City_Game_Studio_Your_Game_Dev_Adventure_Begins/
+Steam,PC,3493540,Transport Fever 3,44.99,,,,,,https://store.steampowered.com/app/3493540/Transport_Fever_3/
+Steam,PC,244850,Space Engineers,14.99,,,,,,https://store.steampowered.com/app/244850/Space_Engineers/
+Steam,PC,4414620,Book Nook,5.59,6.99,1.4,20.0,,,https://store.steampowered.com/app/4414620/Book_Nook/
+Steam,PC,1466860,Age of Empires IV: Anniversary Edition,29.99,,,,,,https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/
+Steam,PC,250900,The Binding of Isaac: Rebirth,10.99,,,,,,https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/
+Steam,PC,270880,American Truck Simulator,16.99,,,,,,https://store.steampowered.com/app/270880/American_Truck_Simulator/
+Steam,PC,3949040,RV There Yet?,6.69,,,,,,https://store.steampowered.com/app/3949040/RV_There_Yet/
+Steam,PC,255710,Cities: Skylines,24.99,,,,,,https://store.steampowered.com/app/255710/Cities_Skylines/
+Steam,PC,714010,Aimlabs,0.0,,,,,,https://store.steampowered.com/app/714010/Aimlabs/
+Steam,PC,632470,Disco Elysium - The Final Cut,7.99,31.99,24.0,75.0,,,https://store.steampowered.com/app/632470/Disco_Elysium_The_Final_Cut/
+Steam,PC,5306540,Groundwork Simulator,15.74,22.49,6.75,30.0,,,https://store.steampowered.com/app/5306540/Groundwork_Simulator/
+Steam,PC,1812450,Bellwright,16.49,24.99,8.5,34.0,,,https://store.steampowered.com/app/1812450/Bellwright/
+Steam,PC,1285190,Borderlands 4,59.99,,,,,,https://store.steampowered.com/app/1285190/Borderlands_4/
+Steam,PC,3812600,ReStory: Chill Electronics Repairs,14.99,,,,,,https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/
+Steam,PC,244210,Assetto Corsa,15.49,,,,,,https://store.steampowered.com/app/244210/Assetto_Corsa/
+Steam,PC,1636440,SILENT HILL: Townfall,35.98,44.98,9.0,20.0,,,https://store.steampowered.com/app/1636440/SILENT_HILL_Townfall/
+Steam,PC,1671210,DELTARUNE,20.99,,,,,,https://store.steampowered.com/app/1671210/DELTARUNE/
+Steam,PC,2849750,KILLDOZER SIMULATOR,6.02,6.69,0.67,10.0,,,https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/
+Steam,PC,4167640,Horde of Distraction,3.9,6.5,2.6,40.0,,,https://store.steampowered.com/app/4167640/Horde_of_Distraction/
+Steam,PC,701160,Kingdom Two Crowns,3.35,16.75,13.4,80.0,,,https://store.steampowered.com/app/701160/Kingdom_Two_Crowns/
+Steam,PC,3669570,Alchemy Factory,11.99,14.99,3.0,20.0,,,https://store.steampowered.com/app/3669570/Alchemy_Factory/
+Steam,PC,3509380,GrimKeep,8.93,13.75,4.82,35.1,,,https://store.steampowered.com/app/3509380/GrimKeep/
+Steam,PC,3079210,Hell Let Loose: Vietnam,27.99,34.99,7.0,20.0,,,https://store.steampowered.com/app/3079210/Hell_Let_Loose_Vietnam/
+Steam,PC,4369130,Chop Chop Inc.,8.22,11.75,3.53,30.0,,,https://store.steampowered.com/app/4369130/Chop_Chop_Inc/
+Steam,PC,105600,Terraria,8.5,,,,,,https://store.steampowered.com/app/105600/Terraria/
+Steam,PC,356190,Middle-earth™: Shadow of War™,3.49,34.99,31.5,90.0,,,https://store.steampowered.com/app/356190/Middleearth_Shadow_of_War/
+Steam,PC,335300,DARK SOULS™ II: Scholar of the First Sin,14.99,29.99,15.0,50.0,,,https://store.steampowered.com/app/335300/DARK_SOULS_II_Scholar_of_the_First_Sin/
+Steam,PC,3687090,Dice Hoarder,4.79,,,,,,https://store.steampowered.com/app/3687090/Dice_Hoarder/
+Steam,PC,5037200,just volleyball,6.49,,,,,,https://store.steampowered.com/app/5037200/just_volleyball/
+Steam,PC,1874880,Arma Reforger,32.99,,,,,,https://store.steampowered.com/app/1874880/Arma_Reforger/
+Steam,PC,3892270,Gamble With Your Friends,6.69,,,,,,https://store.steampowered.com/app/3892270/Gamble_With_Your_Friends/
+Steam,PC,291550,Brawlhalla,0.0,,,,,,https://store.steampowered.com/app/291550/Brawlhalla/
+Steam,PC,2379780,Balatro,12.79,,,,,,https://store.steampowered.com/app/2379780/Balatro/
+Steam,PC,870780,CONTROL Ultimate Edition,4.94,32.99,28.05,85.0,,,https://store.steampowered.com/app/870780/CONTROL_Ultimate_Edition/
+Steam,PC,218620,PAYDAY 2,3.99,7.99,4.0,50.1,,,https://store.steampowered.com/app/218620/PAYDAY_2/
+Steam,PC,3010850,Gears of War: E-Day,59.99,,,,,,https://store.steampowered.com/app/3010850/Gears_of_War_EDay/
+Steam,PC,1304930,The Outlast Trials,33.5,,,,,,https://store.steampowered.com/app/1304930/The_Outlast_Trials/
+Steam,PC,1941540,Mafia: The Old Country,35.99,59.99,24.0,40.0,,,https://store.steampowered.com/app/1941540/Mafia_The_Old_Country/
+Steam,PC,1129580,Medieval Dynasty,13.49,26.99,13.5,50.0,,,https://store.steampowered.com/app/1129580/Medieval_Dynasty/
+Steam,PC,787480,Phoenix Wright: Ace Attorney Trilogy,6.24,24.98,18.74,75.0,,,https://store.steampowered.com/app/787480/Phoenix_Wright_Ace_Attorney_Trilogy/
+Steam,PC,1665460,eFootball™,0.0,,,,,,https://store.steampowered.com/app/1665460/eFootball/
+Steam,PC,444200,World of Tanks Blitz,0.0,,,,,,https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/
+Steam,PC,2162800,shapez 2 - Factory,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/2162800/shapez_2_Factory/
+Steam,PC,2074920,The First Descendant,0.0,,,,,,https://store.steampowered.com/app/2074920/The_First_Descendant/
+Steam,PC,1669000,Age of Wonders 4,41.99,,,,,,https://store.steampowered.com/app/1669000/Age_of_Wonders_4/
+Steam,PC,1172620,Sea of Thieves: 2026 Edition,39.99,,,,,,https://store.steampowered.com/app/1172620/Sea_of_Thieves_2026_Edition/
+Steam,PC,5378110,One More Lawn,5.69,,,,,,https://store.steampowered.com/app/5378110/One_More_Lawn/
+Steam,PC,2397300,Half Sword,22.99,,,,,,https://store.steampowered.com/app/2397300/Half_Sword/
+Steam,PC,2929250,over the hill,22.49,,,,,,https://store.steampowered.com/app/2929250/over_the_hill/
+Steam,PC,1149460,ICARUS,31.99,,,,,,https://store.steampowered.com/app/1149460/ICARUS/
+Steam,PC,4189120,Debauchery & Magic,17.75,,,,,,https://store.steampowered.com/app/4189120/Debauchery_Magic/
+Steam,PC,3059520,F1® 25,44.99,,,,,,https://store.steampowered.com/app/3059520/F1_25/
+Steam,PC,4264000,Orion Blue,12.31,14.49,2.18,15.0,,,https://store.steampowered.com/app/4264000/Orion_Blue/
+Steam,PC,2223980,Nomad Drive,12.39,,,,,,https://store.steampowered.com/app/2223980/Nomad_Drive/
+Steam,PC,2661300,Grounded 2,24.99,,,,,,https://store.steampowered.com/app/2661300/Grounded_2/
+Steam,PC,1272080,PAYDAY 3,23.99,,,,,,https://store.steampowered.com/app/1272080/PAYDAY_3/
+Steam,PC,5467360,University Architect,12.59,13.99,1.4,10.0,,,https://store.steampowered.com/app/5467360/University_Architect/
+Steam,PC,2215200,LEGO® Batman™: Legacy of the Dark Knight,41.99,59.99,18.0,30.0,,,https://store.steampowered.com/app/2215200/LEGO_Batman_Legacy_of_the_Dark_Knight/
+Steam,PC,289070,Sid Meier’s Civilization® VI,49.99,,,,,,https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/
+Steam,PC,2155070,Fate/EXTRA Record,49.99,,,,,,https://store.steampowered.com/app/2155070/FateEXTRA_Record/
+Steam,PC,1594320,Captain of Industry,20.65,29.5,8.85,30.0,,,https://store.steampowered.com/app/1594320/Captain_of_Industry/
+Steam,PC,1943950,Escape the Backrooms,7.99,,,,,,https://store.steampowered.com/app/1943950/Escape_the_Backrooms/
+Steam,PC,4421010,Bills Must Be Paid,5.03,6.29,1.26,20.0,,,https://store.steampowered.com/app/4421010/Bills_Must_Be_Paid/
+Steam,PC,1607250,MY HERO ULTRA RUMBLE,0.0,,,,,,https://store.steampowered.com/app/1607250/MY_HERO_ULTRA_RUMBLE/
+Steam,PC,3061570,Persona5: The Phantom X,0.0,,,,,,https://store.steampowered.com/app/3061570/Persona5_The_Phantom_X/
+Steam,PC,359320,Elite Dangerous,3.74,14.99,11.25,75.1,,,https://store.steampowered.com/app/359320/Elite_Dangerous/
+Steam,PC,304390,FOR HONOR™,24.99,,,,,,https://store.steampowered.com/app/304390/FOR_HONOR/
+Steam,PC,1118520,Paralives,33.5,,,,,,https://store.steampowered.com/app/1118520/Paralives/
+Steam,PC,3189340,Dungeons of Eternity,14.99,24.99,10.0,40.0,,,https://store.steampowered.com/app/3189340/Dungeons_of_Eternity/
+Steam,PC,367520,Hollow Knight,12.79,,,,,,https://store.steampowered.com/app/367520/Hollow_Knight/
+Steam,PC,311210,Call of Duty®: Black Ops III,44.99,,,,,,https://store.steampowered.com/app/311210/Call_of_Duty_Black_Ops_III/
+Steam,PC,2479810,Gray Zone Warfare,34.99,,,,,,https://store.steampowered.com/app/2479810/Gray_Zone_Warfare/
+Steam,PC,1913120,Tears of Metal,15.99,19.99,4.0,20.0,,,https://store.steampowered.com/app/1913120/Tears_of_Metal/
+Steam,PC,686060,Mewgenics,24.99,,,,,,https://store.steampowered.com/app/686060/Mewgenics/
+Steam,PC,4618570,Booster Pack Heroes,8.19,,,,,,https://store.steampowered.com/app/4618570/Booster_Pack_Heroes/
+Steam,PC,99910,Puzzle Pirates,0.0,,,,,,https://store.steampowered.com/app/99910/Puzzle_Pirates/
+Steam,PC,1966720,Lethal Company,8.5,,,,,,https://store.steampowered.com/app/1966720/Lethal_Company/
+Steam,PC,2719750,Star Birds,11.72,16.75,5.03,30.0,,,https://store.steampowered.com/app/2719750/Star_Birds/
+Steam,PC,4576490,Casualties: Unknown,18.99,,,,,,https://store.steampowered.com/app/4576490/Casualties_Unknown/
+Steam,PC,287700,METAL GEAR SOLID V: THE PHANTOM PAIN,14.99,24.99,10.0,40.0,,,https://store.steampowered.com/app/287700/METAL_GEAR_SOLID_V_THE_PHANTOM_PAIN/
+Steam,PC,1161580,Hardspace: Shipbreaker,8.99,29.99,21.0,70.0,,,https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker/
+Steam,PC,2863680,ZERO PARADES: Director's Cut,27.99,34.99,7.0,20.0,,,https://store.steampowered.com/app/2863680/ZERO_PARADES_Directors_Cut/
+Steam,PC,538030,Xenonauts 2,13.99,34.99,21.0,60.0,,,https://store.steampowered.com/app/538030/Xenonauts_2/
+Steam,PC,47890,The Sims™ 3,17.99,,,,,,https://store.steampowered.com/app/47890/The_Sims_3/
+Steam,PC,2950340,LEGO® Harry Potter™ Collection,3.29,32.99,29.7,90.0,,,https://store.steampowered.com/app/2950340/LEGO_Harry_Potter_Collection/
+Steam,PC,5458210,How They Built the Pyramids,4.79,,,,,,https://store.steampowered.com/app/5458210/How_They_Built_the_Pyramids/
+Steam,PC,5123310,Trash to Trees: Tidy up the forest!,4.76,5.29,0.53,10.0,,,https://store.steampowered.com/app/5123310/Trash_to_Trees_Tidy_up_the_forest/
+Steam,PC,1938090,Call of Duty®,0.0,,,,,,https://store.steampowered.com/app/1938090/Call_of_Duty/
+Steam,PC,4508340,NTE: Neverness to Everness,0.0,,,,,,https://store.steampowered.com/app/4508340/NTE_Neverness_to_Everness/
+Steam,PC,4704690,MECCHA CHAMELEON,5.29,,,,,,https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+Steam,PC,285900,Gang Beasts,6.39,15.99,9.6,60.0,,,https://store.steampowered.com/app/285900/Gang_Beasts/
+Steam,PC,1430190,Killing Floor 3,13.99,34.99,21.0,60.0,,,https://store.steampowered.com/app/1430190/Killing_Floor_3/
+Steam,PC,223750,DCS World Steam Edition,0.0,,,,,,https://store.steampowered.com/app/223750/DCS_World_Steam_Edition/
+Steam,PC,4380490,Cat Mail Co.,12.99,19.68,6.69,34.0,,,https://store.steampowered.com/app/4380490/Cat_Mail_Co/
+Steam,PC,655500,MX Bikes,29.5,,,,,,https://store.steampowered.com/app/655500/MX_Bikes/
+Steam,PC,3405340,Megabonk,4.67,8.5,3.83,45.1,,,https://store.steampowered.com/app/3405340/Megabonk/
+Steam,PC,952060,Resident Evil 3,6.99,34.99,28.0,80.0,,,https://store.steampowered.com/app/952060/Resident_Evil_3/
+Steam,PC,4656000,BOMBANANA!,7.15,,,,,,https://store.steampowered.com/app/4656000/BOMBANANA/
+Steam,PC,3940610,EA SPORTS™ Madden NFL 27,36.0,89.99,53.99,60.0,,,https://store.steampowered.com/app/3940610/EA_SPORTS_Madden_NFL_27/
+Steam,PC,2747330,Species: Unknown,6.8,8.5,1.7,20.0,,,https://store.steampowered.com/app/2747330/Species_Unknown/
+Steam,PC,594570,Total War: WARHAMMER II,39.99,,,,,,https://store.steampowered.com/app/594570/Total_War_WARHAMMER_II/
+Steam,PC,4197610,Librarian: Tidy Up the Arcane Library!,4.23,5.29,1.06,20.0,,,https://store.steampowered.com/app/4197610/Librarian_Tidy_Up_the_Arcane_Library/
+Steam,PC,2740170,Horse Racing Manager,16.79,20.99,4.2,20.0,,,https://store.steampowered.com/app/2740170/Horse_Racing_Manager/
+Steam,PC,3259780,FINAL FANTASY RESONANCE,39.99,,,,,,https://store.steampowered.com/app/3259780/FINAL_FANTASY_RESONANCE/
+Steam,PC,1677280,Company of Heroes 3,47.99,,,,,,https://store.steampowered.com/app/1677280/Company_of_Heroes_3/
+Steam,PC,3722330,Shift At Midnight,9.99,,,,,,https://store.steampowered.com/app/3722330/Shift_At_Midnight/
+Steam,PC,5129200,President FC: Football Club Owner,11.89,13.99,2.1,15.0,,,https://store.steampowered.com/app/5129200/President_FC_Football_Club_Owner/
+Steam,PC,594650,Hunt: Showdown 1896,25.99,,,,,,https://store.steampowered.com/app/594650/Hunt_Showdown_1896/
+Steam,PC,784080,MechWarrior 5: Mercenaries,24.99,,,,,,https://store.steampowered.com/app/784080/MechWarrior_5_Mercenaries/
+Steam,PC,2879840,Escape Simulator 2,14.99,,,,,,https://store.steampowered.com/app/2879840/Escape_Simulator_2/
+Steam,PC,493520,GTFO,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/493520/GTFO/
+Steam,PC,1313140,Cult of the Lamb,19.49,,,,,,https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/
+Steam,PC,3581230,Cozy Game Restoration,12.99,,,,,,https://store.steampowered.com/app/3581230/Cozy_Game_Restoration/
+Steam,PC,1818450,STALZONE,0.0,,,,,,https://store.steampowered.com/app/1818450/STALZONE/
+Steam,PC,110800,L.A. Noire,5.39,17.99,12.6,70.0,,,https://store.steampowered.com/app/110800/LA_Noire/
+Steam,PC,3285880,MONOMOON,9.99,,,,,,https://store.steampowered.com/app/3285880/MONOMOON/
+Steam,PC,590830,s&box,9.09,,,,,,https://store.steampowered.com/app/590830/sbox/
+Steam,PC,3844970,Burglin' Gnomes,4.92,8.2,3.28,40.0,,,https://store.steampowered.com/app/3844970/Burglin_Gnomes/
+Steam,PC,3669620,Warhammer Survivors,6.39,,,,,,https://store.steampowered.com/app/3669620/Warhammer_Survivors/
+Steam,PC,1631270,StarRupture,13.59,20.48,6.89,33.6,,,https://store.steampowered.com/app/1631270/StarRupture/
+Steam,PC,107410,Arma 3,24.99,,,,,,https://store.steampowered.com/app/107410/Arma_3/
+Steam,PC,2643390,Star Trek: Voyager - Across the Unknown,20.99,29.99,9.0,30.0,,,https://store.steampowered.com/app/2643390/Star_Trek_Voyager_Across_the_Unknown/
+Steam,PC,2644610,Menace from the Deep,3.57,14.29,10.72,75.0,,,https://store.steampowered.com/app/2644610/Menace_from_the_Deep/
+Steam,PC,1533390,Gorilla Tag,16.75,,,,,,https://store.steampowered.com/app/1533390/Gorilla_Tag/
+Steam,PC,3065800,Marathon,34.99,,,,,,https://store.steampowered.com/app/3065800/Marathon/
+Steam,PC,2590240,METRO 2039,59.99,,,,,,https://store.steampowered.com/app/2590240/METRO_2039/
+Steam,PC,648800,Raft,17.75,,,,,,https://store.steampowered.com/app/648800/Raft/
+Steam,PC,3808690,Pathogenic,6.49,9.99,3.5,35.0,,,https://store.steampowered.com/app/3808690/Pathogenic/
+Steam,PC,4000,Garry's Mod,6.99,,,,,,https://store.steampowered.com/app/4000/Garrys_Mod/
+Steam,PC,641990,The Escapists 2,1.99,19.99,18.0,90.0,,,https://store.steampowered.com/app/641990/The_Escapists_2/
+Steam,PC,427410,Abiotic Factor,29.99,,,,,,https://store.steampowered.com/app/427410/Abiotic_Factor/
+Steam,PC,1599340,Lost Ark,0.0,,,,,,https://store.steampowered.com/app/1599340/Lost_Ark/
+Steam,PC,3052450,Morimens,0.0,,,,,,https://store.steampowered.com/app/3052450/Morimens/
+Steam,PC,3105440,Heroes of Might and Magic: Olden Era,25.89,34.99,9.1,26.0,,,https://store.steampowered.com/app/3105440/Heroes_of_Might_and_Magic_Olden_Era/
+Steam,PC,1250410,Microsoft Flight Simulator (2020) 40th Anniversary Edition,59.99,,,,,,https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator_2020_40th_Anniversary_Edition/
+Steam,PC,1449110,The Outer Worlds 2,59.99,,,,,,https://store.steampowered.com/app/1449110/The_Outer_Worlds_2/
+Steam,PC,3751950,Assassin's Creed Black Flag Resynced,49.99,,,,,,https://store.steampowered.com/app/3751950/Assassins_Creed_Black_Flag_Resynced/
+Steam,PC,2487190,Main Sequence,21.99,,,,,,https://store.steampowered.com/app/2487190/Main_Sequence/
+Steam,PC,2887580,Active Matter,24.99,,,,,,https://store.steampowered.com/app/2887580/Active_Matter/
+Steam,PC,951240,Obenseuer,14.2,20.29,6.09,30.0,,,https://store.steampowered.com/app/951240/Obenseuer/
+Steam,PC,3041230,Windrose,24.99,,,,,,https://store.steampowered.com/app/3041230/Windrose/
+Steam,PC,767560,War Robots,0.0,,,,,,https://store.steampowered.com/app/767560/War_Robots/
+Steam,PC,620980,Beat Saber,19.99,,,,,,https://store.steampowered.com/app/620980/Beat_Saber/
+Steam,PC,646570,Slay the Spire,4.99,19.99,15.0,75.0,,,https://store.steampowered.com/app/646570/Slay_the_Spire/
+Steam,PC,2763740,Revolution Idle,0.0,,,,,,https://store.steampowered.com/app/2763740/Revolution_Idle/
+Steam,PC,251570,7 Days to Die,37.99,,,,,,https://store.steampowered.com/app/251570/7_Days_to_Die/
+Steam,PC,2432860,MENACE,25.89,34.99,9.1,26.0,,,https://store.steampowered.com/app/2432860/MENACE/
+Steam,PC,2142790,Fields of Mistria,11.79,,,,,,https://store.steampowered.com/app/2142790/Fields_of_Mistria/
+Steam,PC,1547000,Grand Theft Auto: San Andreas – The Definitive Edition,59.99,,,,,,https://store.steampowered.com/app/1547000/Grand_Theft_Auto_San_Andreas_The_Definitive_Edition/
+Steam,PC,1207650,Suzerain,3.99,15.99,12.0,75.0,,,https://store.steampowered.com/app/1207650/Suzerain/
+Steam,PC,286160,Tabletop Simulator,16.75,,,,,,https://store.steampowered.com/app/286160/Tabletop_Simulator/
+Steam,PC,2507950,Delta Force,0.0,,,,,,https://store.steampowered.com/app/2507950/Delta_Force/
+Steam,PC,1771300,Kingdom Come: Deliverance II,49.99,,,,,,https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/
+Steam,PC,629730,Blade and Sorcery,24.99,,,,,,https://store.steampowered.com/app/629730/Blade_and_Sorcery/
+Steam,PC,1176470,Terra Invicta,17.49,34.99,17.5,50.0,,,https://store.steampowered.com/app/1176470/Terra_Invicta/
+Steam,PC,508440,Totally Accurate Battle Simulator,5.43,15.99,10.56,66.0,,,https://store.steampowered.com/app/508440/Totally_Accurate_Battle_Simulator/
+Steam,PC,1465360,SnowRunner,24.99,,,,,,https://store.steampowered.com/app/1465360/SnowRunner/
+Steam,PC,4069520,Super Battle Golf,6.59,10.99,4.4,40.0,,,https://store.steampowered.com/app/4069520/Super_Battle_Golf/
+Steam,PC,4110770,Apple Crumble,7.65,8.5,0.85,10.0,,,https://store.steampowered.com/app/4110770/Apple_Crumble/
+Steam,PC,204100,Max Payne 3,5.39,17.99,12.6,70.0,,,https://store.steampowered.com/app/204100/Max_Payne_3/
+Steam,PC,4088360,Funeral for the Sun,15.99,,,,,,https://store.steampowered.com/app/4088360/Funeral_for_the_Sun/
+Steam,PC,322170,Geometry Dash,4.29,,,,,,https://store.steampowered.com/app/322170/Geometry_Dash/
+Steam,PC,2437170,SMITE 2,24.99,,,,,,https://store.steampowered.com/app/2437170/SMITE_2/
+Steam,PC,1284210,Guild Wars 2®,0.0,,,,,,https://store.steampowered.com/app/1284210/Guild_Wars_2/
+Steam,PC,2681030,Outbound,13.99,19.99,6.0,30.0,,,https://store.steampowered.com/app/2681030/Outbound/
+Steam,PC,1289670,EA Play,5.99,,,,,,https://store.steampowered.com/app/1289670/EA_Play/
+Steam,PC,5156290,Chief? About That File...,5.51,6.49,0.98,15.1,,,https://store.steampowered.com/app/5156290/Chief_About_That_File/
+Steam,PC,945360,Among Us,2.39,3.99,1.6,40.1,,,https://store.steampowered.com/app/945360/Among_Us/
+Steam,PC,3065940,Gallipoli,18.74,24.99,6.25,25.0,,,https://store.steampowered.com/app/3065940/Gallipoli/
+Steam,PC,1562430,DREDGE,9.59,23.99,14.4,60.0,,,https://store.steampowered.com/app/1562430/DREDGE/
+Steam,PC,3188660,Motocross The Game,34.99,,,,,,https://store.steampowered.com/app/3188660/Motocross_The_Game/
+Steam,PC,1357210,Galactic Civilizations IV,11.79,35.75,23.96,67.0,,,https://store.steampowered.com/app/1357210/Galactic_Civilizations_IV/
+Steam,PC,380600,Fishing Planet,0.0,,,,,,https://store.steampowered.com/app/380600/Fishing_Planet/
+Steam,PC,12200,Bully: Scholarship Edition,3.49,9.99,6.5,65.1,,,https://store.steampowered.com/app/12200/Bully_Scholarship_Edition/
+Steam,PC,1062090,Timberborn,20.65,29.5,8.85,30.0,,,https://store.steampowered.com/app/1062090/Timberborn/
+Steam,PC,5541730,Night Lab,6.96,8.19,1.23,15.0,,,https://store.steampowered.com/app/5541730/Night_Lab/
+Steam,PC,1324780,Easy Red 2,7.99,,,,,,https://store.steampowered.com/app/1324780/Easy_Red_2/
+Steam,PC,2071280,Ravenswatch,8.39,20.99,12.6,60.0,,,https://store.steampowered.com/app/2071280/Ravenswatch/
+Steam,PC,2764460,Sandustry,8.99,17.99,9.0,50.0,,,https://store.steampowered.com/app/2764460/Sandustry/
+Steam,PC,3450310,Europa Universalis V,49.99,,,,,,https://store.steampowered.com/app/3450310/Europa_Universalis_V/
+Steam,PC,391540,Undertale,1.39,6.99,5.6,80.1,,,https://store.steampowered.com/app/391540/Undertale/
+Steam,PC,1641960,Forever Skies,9.99,24.99,15.0,60.0,,,https://store.steampowered.com/app/1641960/Forever_Skies/
+Steam,PC,264710,Subnautica,25.99,,,,,,https://store.steampowered.com/app/264710/Subnautica/
+Steam,PC,3784030,RACCOIN: Coin Pusher Roguelike,8.39,11.99,3.6,30.0,,,https://store.steampowered.com/app/3784030/RACCOIN_Coin_Pusher_Roguelike/
+Steam,PC,3314580,Trash Day,5.19,6.49,1.3,20.0,,,https://store.steampowered.com/app/3314580/Trash_Day/
+Steam,PC,3070070,TCG Card Shop Simulator,17.75,,,,,,https://store.steampowered.com/app/3070070/TCG_Card_Shop_Simulator/
+Steam,PC,209000,Batman™: Arkham Origins,2.99,14.99,12.0,80.1,,,https://store.steampowered.com/app/209000/Batman_Arkham_Origins/
+Steam,PC,1577120,The Quarry,6.49,64.99,58.5,90.0,,,https://store.steampowered.com/app/1577120/The_Quarry/
+Steam,PC,1611600,WARNO,34.99,,,,,,https://store.steampowered.com/app/1611600/WARNO/
+Steam,PC,5588570,My Cat Cafe Simulator,4.86,6.49,1.63,25.1,,,https://store.steampowered.com/app/5588570/My_Cat_Cafe_Simulator/
+Steam,PC,1286220,Sea Power : Naval Combat in the Missile Age,41.99,,,,,,https://store.steampowered.com/app/1286220/Sea_Power_Naval_Combat_in_the_Missile_Age/
+Steam,PC,5061290,Roll for Order: Sort Every Set!,4.31,4.79,0.48,10.0,,,https://store.steampowered.com/app/5061290/Roll_for_Order_Sort_Every_Set/
+Steam,PC,3115160,"Warhammer 40,000: Boltgun 2",22.49,,,,,,https://store.steampowered.com/app/3115160/Warhammer_40000_Boltgun_2/
+Steam,PC,3419520,Quarantine Zone: The Last Check,11.04,16.99,5.95,35.0,,,https://store.steampowered.com/app/3419520/Quarantine_Zone_The_Last_Check/
+Steam,PC,1620730,Hell is Us,13.49,44.99,31.5,70.0,,,https://store.steampowered.com/app/1620730/Hell_is_Us/
+Steam,PC,2321470,Deep Rock Galactic: Survivor,5.49,10.99,5.5,50.0,,,https://store.steampowered.com/app/2321470/Deep_Rock_Galactic_Survivor/
+Steam,PC,1426210,It Takes Two,34.99,,,,,,https://store.steampowered.com/app/1426210/It_Takes_Two/
+Steam,PC,1971870,Mortal Kombat 1,6.74,44.99,38.25,85.0,,,https://store.steampowered.com/app/1971870/Mortal_Kombat_1/
+Steam,PC,2307350,Into the Radius 2,23.45,33.5,10.05,30.0,,,https://store.steampowered.com/app/2307350/Into_the_Radius_2/
+Steam,PC,2567870,Chained Together,3.43,4.29,0.86,20.0,,,https://store.steampowered.com/app/2567870/Chained_Together/
+Steam,PC,617830,SUPERHOT VR,7.99,19.99,12.0,60.0,,,https://store.steampowered.com/app/617830/SUPERHOT_VR/
+Steam,PC,2686570,Waltz and Jam,15.29,30.98,15.69,50.6,,,https://store.steampowered.com/app/2686570/Waltz_and_Jam/
+Steam,PC,1145350,Hades II,24.99,,,,,,https://store.steampowered.com/app/1145350/Hades_II/
+Steam,PC,3601810,Clear the Snow,4.55,5.69,1.14,20.0,,,https://store.steampowered.com/app/3601810/Clear_the_Snow/
+Steam,PC,4732690,Arknights: Endfield,0.0,,,,,,https://store.steampowered.com/app/4732690/Arknights_Endfield/
+Steam,PC,2486820,Sonic Racing: CrossWorlds,34.99,,,,,,https://store.steampowered.com/app/2486820/Sonic_Racing_CrossWorlds/
+Steam,PC,3629430,DREADMOOR,17.75,,,,,,https://store.steampowered.com/app/3629430/DREADMOOR/
+Steam,PC,1388880,Doki Doki Literature Club Plus!,14.99,,,,,,https://store.steampowered.com/app/1388880/Doki_Doki_Literature_Club_Plus/
+Steam,PC,597180,Old World,3.14,34.99,31.85,91.0,,,https://store.steampowered.com/app/597180/Old_World/
+Steam,PC,2881650,Content Warning,3.96,6.39,2.43,38.0,,,https://store.steampowered.com/app/2881650/Content_Warning/
+Steam,PC,504230,Celeste,3.99,15.99,12.0,75.0,,,https://store.steampowered.com/app/504230/Celeste/
+Steam,PC,2670630,Supermarket Simulator,16.75,,,,,,https://store.steampowered.com/app/2670630/Supermarket_Simulator/
+Steam,PC,346110,ARK: Survival Evolved,12.79,,,,,,https://store.steampowered.com/app/346110/ARK_Survival_Evolved/
+Steam,PC,1479730,Commandos: Origins,27.59,45.99,18.4,40.0,,,https://store.steampowered.com/app/1479730/Commandos_Origins/
+Steam,PC,1355090,RAILGRADE,2.49,24.99,22.5,90.0,,,https://store.steampowered.com/app/1355090/RAILGRADE/
+Steam,PC,1366540,Dyson Sphere Program,12.39,15.49,3.1,20.0,,,https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/
+Steam,PC,3256150,Moomintroll: Winter's Warmth,12.56,16.75,4.19,25.0,,,https://store.steampowered.com/app/3256150/Moomintroll_Winters_Warmth/
+Steam,PC,4004820,FreeStyle Football 2,24.99,,,,,,https://store.steampowered.com/app/4004820/FreeStyle_Football_2/
+Steam,PC,2185060,Two Point Museum,24.99,,,,,,https://store.steampowered.com/app/2185060/Two_Point_Museum/
+Steam,PC,2878450,Master of Command,17.49,24.99,7.5,30.0,,,https://store.steampowered.com/app/2878450/Master_of_Command/
+Steam,PC,3739580,KORRIDOR,6.49,,,,,,https://store.steampowered.com/app/3739580/KORRIDOR/
+Steam,PC,3841510,DYNASTY WARRIORS 3: Complete Edition Remastered,32.99,,,,,,https://store.steampowered.com/app/3841510/DYNASTY_WARRIORS_3_Complete_Edition_Remastered/
+Steam,PC,3569420,Chained Beasts,11.04,16.99,5.95,35.0,,,https://store.steampowered.com/app/3569420/Chained_Beasts/
+Steam,PC,3618850,Pronoun Palace,14.2,17.75,3.55,20.0,,,https://store.steampowered.com/app/3618850/Pronoun_Palace/
+Steam,PC,3407390,ENDLESS Legend™ 2,22.49,44.99,22.5,50.0,,,https://store.steampowered.com/app/3407390/ENDLESS_Legend_2/
+Steam,PC,974480,Echoes of Mystralia,14.2,17.75,3.55,20.0,,,https://store.steampowered.com/app/974480/Echoes_of_Mystralia/
+Steam,PC,1912410,Minecraft Dungeons II,24.99,,,,,,https://store.steampowered.com/app/1912410/Minecraft_Dungeons_II/
+Steam,PC,5501070,Colonials,6.96,8.19,1.23,15.0,,,https://store.steampowered.com/app/5501070/Colonials/
+Steam,PC,21690,Resident Evil 5,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/21690/Resident_Evil_5/
+Steam,PC,3222640,Wild West Pioneers,13.49,17.99,4.5,25.0,,,https://store.steampowered.com/app/3222640/Wild_West_Pioneers/
+Steam,PC,3727090,Horses of Hoofprint Bay,21.99,,,,,,https://store.steampowered.com/app/3727090/Horses_of_Hoofprint_Bay/
+Steam,PC,312520,Rain World,8.99,34.98,25.99,74.3,,,https://store.steampowered.com/app/312520/Rain_World/
+Steam,PC,2527390,Dead Rising Deluxe Remaster,17.99,44.98,26.99,60.0,,,https://store.steampowered.com/app/2527390/Dead_Rising_Deluxe_Remaster/
+Steam,PC,1211630,The Jackbox Party Pack 7,24.99,,,,,,https://store.steampowered.com/app/1211630/The_Jackbox_Party_Pack_7/
+Steam,PC,5037510,Playrooms,6.29,,,,,,https://store.steampowered.com/app/5037510/Playrooms/
+Steam,PC,3552140,Retro Rewind - Video Store Simulator,16.75,,,,,,https://store.steampowered.com/app/3552140/Retro_Rewind_Video_Store_Simulator/
+Steam,PC,3641000,The Incident at Galley House,17.75,,,,,,https://store.steampowered.com/app/3641000/The_Incident_at_Galley_House/
+Steam,PC,1229490,ULTRAKILL,20.99,,,,,,https://store.steampowered.com/app/1229490/ULTRAKILL/
+Steam,PC,1343400,RuneScape ®,0.0,,,,,,https://store.steampowered.com/app/1343400/RuneScape/
+Steam,PC,3028330,Battlefield™ REDSEC,0.0,,,,,,https://store.steampowered.com/app/3028330/Battlefield_REDSEC/
+Steam,PC,979110,Space Haven,6.79,19.99,13.2,66.0,,,https://store.steampowered.com/app/979110/Space_Haven/
+Steam,PC,5181520,Mycelarium,4.19,,,,,,https://store.steampowered.com/app/5181520/Mycelarium/
+Steam,PC,3274580,Anno 117: Pax Romana,49.99,,,,,,https://store.steampowered.com/app/3274580/Anno_117_Pax_Romana/
+Steam,PC,4705510,Happy Wheels,4.59,,,,,,https://store.steampowered.com/app/4705510/Happy_Wheels/
+Steam,PC,1888930,The Last of Us™ Part I,49.99,,,,,,https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/
+Steam,PC,3756010,SUPER BOMBERMAN COLLECTION,12.78,15.98,3.2,20.0,,,https://store.steampowered.com/app/3756010/SUPER_BOMBERMAN_COLLECTION/
+Steam,PC,1243830,Overcooked! All You Can Eat,7.49,29.99,22.5,75.0,,,https://store.steampowered.com/app/1243830/Overcooked_All_You_Can_Eat/
+Steam,PC,1716740,Starfield,44.99,,,,,,https://store.steampowered.com/app/1716740/Starfield/
+Steam,PC,2948190,World of Sea Battle,0.0,,,,,,https://store.steampowered.com/app/2948190/World_of_Sea_Battle/
+Steam,PC,1476970,IdleOn - The Incremental MMO,0.0,,,,,,https://store.steampowered.com/app/1476970/IdleOn_The_Incremental_MMO/
+Steam,PC,850190,Goat Simulator 3,24.99,,,,,,https://store.steampowered.com/app/850190/Goat_Simulator_3/
+Steam,PC,4737150,Shunt & Haul: Rail Logistics,12.21,13.57,1.36,10.0,,,https://store.steampowered.com/app/4737150/Shunt_Haul_Rail_Logistics/
+Steam,PC,1540210,Arizona Sunshine® VR 2,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/1540210/Arizona_Sunshine_VR_2/
+Steam,PC,1710820,Cleared Hot,12.79,15.99,3.2,20.0,,,https://store.steampowered.com/app/1710820/Cleared_Hot/
+Steam,PC,275850,No Man's Sky,49.99,,,,,,https://store.steampowered.com/app/275850/No_Mans_Sky/
+Steam,PC,1622910,Still Wakes the Deep,7.49,29.99,22.5,75.0,,,https://store.steampowered.com/app/1622910/Still_Wakes_the_Deep/
+Steam,PC,499170,Order of the Sinking Star,26.75,,,,,,https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
+Steam,PC,364360,Total War: WARHAMMER,39.99,,,,,,https://store.steampowered.com/app/364360/Total_War_WARHAMMER/
+Steam,PC,433340,Slime Rancher,3.19,15.99,12.8,80.1,,,https://store.steampowered.com/app/433340/Slime_Rancher/
+Steam,PC,2950790,IRON NEST: Heavy Turret Simulator,17.99,,,,,,https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/
+Steam,PC,4218970,Autobahn Police Simulator 4,24.09,,,,,,https://store.steampowered.com/app/4218970/Autobahn_Police_Simulator_4/
+Steam,PC,585420,Trailmakers,19.49,,,,,,https://store.steampowered.com/app/585420/Trailmakers/
+Steam,PC,2315050,We Were Here Tomorrow,13.59,16.99,3.4,20.0,,,https://store.steampowered.com/app/2315050/We_Were_Here_Tomorrow/
+Steam,PC,843390,Vertigo 2,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/843390/Vertigo_2/
+Steam,PC,4876650,Never Sort By Color,8.19,,,,,,https://store.steampowered.com/app/4876650/Never_Sort_By_Color/
+Steam,PC,400750,Call to Arms - Gates of Hell: Ostfront,29.99,,,,,,https://store.steampowered.com/app/400750/Call_to_Arms_Gates_of_Hell_Ostfront/
+Steam,PC,2385530,PGA TOUR 2K25,13.99,39.99,26.0,65.0,,,https://store.steampowered.com/app/2385530/PGA_TOUR_2K25/
+Steam,PC,1790600,DRAGON BALL: Sparking! ZERO,44.99,,,,,,https://store.steampowered.com/app/1790600/DRAGON_BALL_Sparking_ZERO/
+Steam,PC,1419170,My Singing Monsters,0.0,,,,,,https://store.steampowered.com/app/1419170/My_Singing_Monsters/
+Steam,PC,8500,EVE Online,0.0,,,,,,https://store.steampowered.com/app/8500/EVE_Online/
+Steam,PC,221040,Resident Evil 6,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/221040/Resident_Evil_6/
+Steam,PC,686810,Hell Let Loose,11.24,44.99,33.75,75.0,,,https://store.steampowered.com/app/686810/Hell_Let_Loose/
+Steam,PC,620,Portal 2,8.19,,,,,,https://store.steampowered.com/app/620/Portal_2/
+Steam,PC,1677110,Lightyear Frontier,23.49,,,,,,https://store.steampowered.com/app/1677110/Lightyear_Frontier/
+Steam,PC,314650,SpaceEngine,25.99,,,,,,https://store.steampowered.com/app/314650/SpaceEngine/
+Steam,PC,1150640,Yu-Gi-Oh! Legacy of the Duelist : Link Evolution,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/1150640/YuGiOh_Legacy_of_the_Duelist_Link_Evolution/
+Steam,PC,1079800,Pistol Whip,9.51,23.79,14.28,60.0,,,https://store.steampowered.com/app/1079800/Pistol_Whip/
+Steam,PC,2540650,Keyframes,20.29,,,,,,https://store.steampowered.com/app/2540650/Keyframes/
+Steam,PC,1496790,Gotham Knights,7.49,49.99,42.5,85.0,,,https://store.steampowered.com/app/1496790/Gotham_Knights/
+Steam,PC,3092660,Reverse: 1999,0.0,,,,,,https://store.steampowered.com/app/3092660/Reverse_1999/
+Steam,PC,1113120,IXION,8.26,29.5,21.24,72.0,,,https://store.steampowered.com/app/1113120/IXION/
+Steam,PC,2380050,Star Trucker,6.29,20.99,14.7,70.0,,,https://store.steampowered.com/app/2380050/Star_Trucker/
+Steam,PC,431240,Golf With Your Friends,4.99,49.99,45.0,90.0,,,https://store.steampowered.com/app/431240/Golf_With_Your_Friends/
+Steam,PC,940230,Geoplanetical,20.99,,,,,,https://store.steampowered.com/app/940230/Geoplanetical/
+Steam,PC,450540,"Hot Dogs, Horseshoes & Hand Grenades",13.49,14.99,1.5,10.0,,,https://store.steampowered.com/app/450540/Hot_Dogs_Horseshoes_Hand_Grenades/
+Steam,PC,1105420,Game of Thrones Winter is Coming,0.0,,,,,,https://store.steampowered.com/app/1105420/Game_of_Thrones_Winter_is_Coming/
+Steam,PC,3314070,The Sims™ 2 Legacy Collection,24.99,,,,,,https://store.steampowered.com/app/3314070/The_Sims_2_Legacy_Collection/
+Steam,PC,3679080,The Seven Deadly Sins: Origin,0.0,,,,,,https://store.steampowered.com/app/3679080/The_Seven_Deadly_Sins_Origin/
+Steam,PC,1488490,Nivalis Nights,21.99,,,,,,https://store.steampowered.com/app/1488490/Nivalis_Nights/
+Steam,PC,4045480,Drawquarium,9.99,,,,,,https://store.steampowered.com/app/4045480/Drawquarium/
+Steam,PC,463530,Empires of the Undergrowth,6.24,24.99,18.75,75.0,,,https://store.steampowered.com/app/463530/Empires_of_the_Undergrowth/
+Steam,PC,214950,Total War: ROME II - Emperor Edition,24.99,,,,,,https://store.steampowered.com/app/214950/Total_War_ROME_II_Emperor_Edition/
+Steam,PC,435150,Divinity: Original Sin 2 - Definitive Edition,29.99,,,,,,https://store.steampowered.com/app/435150/Divinity_Original_Sin_2_Definitive_Edition/
+Steam,PC,848450,Subnautica: Below Zero,8.57,25.99,17.42,67.0,,,https://store.steampowered.com/app/848450/Subnautica_Below_Zero/
+Steam,PC,698670,Scorn,3.19,31.99,28.8,90.0,,,https://store.steampowered.com/app/698670/Scorn/
+Steam,PC,1888160,ARMORED CORE™ VI FIRES OF RUBICON™,49.99,,,,,,https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/
+Steam,PC,2320980,Loftia,26.99,,,,,,https://store.steampowered.com/app/2320980/Loftia/
+Steam,PC,1013320,Firestone – Idle Clicker Online RPG,0.0,,,,,,https://store.steampowered.com/app/1013320/Firestone_Idle_Clicker_Online_RPG/
+Steam,PC,2060160,The Farmer Was Replaced,8.5,,,,,,https://store.steampowered.com/app/2060160/The_Farmer_Was_Replaced/
+Steam,PC,2800080,Thief VR: Legacy of Shadow,7.19,17.99,10.8,60.0,,,https://store.steampowered.com/app/2800080/Thief_VR_Legacy_of_Shadow/
+Steam,PC,1116050,Starminer,23.99,29.99,6.0,20.0,,,https://store.steampowered.com/app/1116050/Starminer/
+Steam,PC,702320,March of Empires,0.0,,,,,,https://store.steampowered.com/app/702320/March_of_Empires/
+Steam,PC,233860,Kenshi,9.19,22.99,13.8,60.0,,,https://store.steampowered.com/app/233860/Kenshi/
+Steam,PC,757550,Football Story,9.91,12.39,2.48,20.0,,,https://store.steampowered.com/app/757550/Football_Story/
+Steam,PC,3884860,The Wolf Among Us Remastered,22.49,,,,,,https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/
+Steam,PC,2198150,Tiny Glade,12.79,,,,,,https://store.steampowered.com/app/2198150/Tiny_Glade/
+Steam,PC,1593500,God of War,39.99,,,,,,https://store.steampowered.com/app/1593500/God_of_War/
+Steam,PC,2863640,The Midnight Walk,11.24,24.99,13.75,55.0,,,https://store.steampowered.com/app/2863640/The_Midnight_Walk/
+Steam,PC,1940340,Darkest Dungeon® II,9.45,30.49,21.04,69.0,,,https://store.steampowered.com/app/1940340/Darkest_Dungeon_II/
+Steam,PC,436780,Tavern Keeper 🍻,19.19,23.99,4.8,20.0,,,https://store.steampowered.com/app/436780/Tavern_Keeper/
+Steam,PC,1621690,Core Keeper,9.59,15.99,6.4,40.0,,,https://store.steampowered.com/app/1621690/Core_Keeper/
+Steam,PC,3271280,Shroom and Gloom,13.99,,,,,,https://store.steampowered.com/app/3271280/Shroom_and_Gloom/
+Steam,PC,550,Left 4 Dead 2,8.19,,,,,,https://store.steampowered.com/app/550/Left_4_Dead_2/
+Steam,PC,1627720,Lies of P,49.99,,,,,,https://store.steampowered.com/app/1627720/Lies_of_P/
+Steam,PC,393380,Squad,14.79,36.99,22.2,60.0,,,https://store.steampowered.com/app/393380/Squad/
+Steam,PC,5066010,Here Comes the Horde,5.99,,,,,,https://store.steampowered.com/app/5066010/Here_Comes_the_Horde/
+Steam,PC,601050,Attack on Titan 2 - A.O.T.2,39.99,,,,,,https://store.steampowered.com/app/601050/Attack_on_Titan_2_AOT2/
+Steam,PC,239250,Castlevania: Lords of Shadow 2,4.99,24.99,20.0,80.0,,,https://store.steampowered.com/app/239250/Castlevania_Lords_of_Shadow_2/
+Steam,PC,1969370,LEGO® Party!,19.79,32.99,13.2,40.0,,,https://store.steampowered.com/app/1969370/LEGO_Party/
+Steam,PC,2871520,Deep Dish Dungeon,9.74,12.99,3.25,25.0,,,https://store.steampowered.com/app/2871520/Deep_Dish_Dungeon/
+Steam,PC,2308690,Ground of Aces – The World War II Airbase Builder,16.24,24.99,8.75,35.0,,,https://store.steampowered.com/app/2308690/Ground_of_Aces_The_World_War_II_Airbase_Builder/
+Steam,PC,221260,Little Inferno,1.27,12.79,11.52,90.1,,,https://store.steampowered.com/app/221260/Little_Inferno/
+Steam,PC,2081470,Red Matter 2,12.64,22.99,10.35,45.0,,,https://store.steampowered.com/app/2081470/Red_Matter_2/
+Steam,PC,3347910,Rat Game,4.79,,,,,,https://store.steampowered.com/app/3347910/Rat_Game/
+Steam,PC,304240,Resident Evil,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/304240/Resident_Evil/
+Steam,PC,457140,Oxygen Not Included,18.99,,,,,,https://store.steampowered.com/app/457140/Oxygen_Not_Included/
+Steam,PC,293760,Automation - The Car Company Tycoon Game,22.99,,,,,,https://store.steampowered.com/app/293760/Automation_The_Car_Company_Tycoon_Game/
+Steam,PC,365360,Battle Brothers,7.49,24.99,17.5,70.0,,,https://store.steampowered.com/app/365360/Battle_Brothers/
+Steam,PC,2333480,RAID: Shadow Legends,0.0,,,,,,https://store.steampowered.com/app/2333480/RAID_Shadow_Legends/
+Steam,PC,2914150,Yunyun Syndrome!? Rhythm Psychosis,6.66,11.49,4.83,42.0,,,https://store.steampowered.com/app/2914150/Yunyun_Syndrome_Rhythm_Psychosis/
+Steam,PC,962130,Grounded,34.99,,,,,,https://store.steampowered.com/app/962130/Grounded/
+Steam,PC,3834090,YAPYAP,5.95,8.5,2.55,30.0,,,https://store.steampowered.com/app/3834090/YAPYAP/
+Steam,PC,1942280,Brotato,3.99,,,,,,https://store.steampowered.com/app/1942280/Brotato/
+Steam,PC,1687950,Persona 5 Royal,49.99,,,,,,https://store.steampowered.com/app/1687950/Persona_5_Royal/
+Steam,PC,1133870,Space Engineers 2,22.25,,,,,,https://store.steampowered.com/app/1133870/Space_Engineers_2/
+Steam,PC,513710,SCUM,15.99,39.99,24.0,60.0,,,https://store.steampowered.com/app/513710/SCUM/
+Steam,PC,1913370,OPERATOR,16.75,,,,,,https://store.steampowered.com/app/1913370/OPERATOR/
+Steam,PC,4294490,"KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000",4.4,6.29,1.89,30.0,,,https://store.steampowered.com/app/4294490/KOTAMON_My_Sis_Found_A_SuperRare_Card_In_Her_Cereal_Box_So_I_Became_A_Garbage_Man_To_Find_The_Entire_Collection_And_Earn_$1000000/
+Steam,PC,814380,Sekiro™: Shadows Die Twice - GOTY Edition,49.9,,,,,,https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice_GOTY_Edition/
+Steam,PC,2496180,Ghost Town,9.99,19.99,10.0,50.0,,,https://store.steampowered.com/app/2496180/Ghost_Town/
+Steam,PC,1588550,Cairn,24.99,,,,,,https://store.steampowered.com/app/1588550/Cairn/
+Steam,PC,4108000,Machine Party,6.49,,,,,,https://store.steampowered.com/app/4108000/Machine_Party/
+Steam,PC,3456930,Pure Pool Pro,17.99,27.98,9.99,35.7,,,https://store.steampowered.com/app/3456930/Pure_Pool_Pro/
+Steam,PC,3614130,Shelves and Sorcery: Tidy Up the Enchanted Shop,4.23,5.29,1.06,20.0,,,https://store.steampowered.com/app/3614130/Shelves_and_Sorcery_Tidy_Up_the_Enchanted_Shop/
+Steam,PC,3989790,Cranked,20.47,24.09,3.62,15.0,,,https://store.steampowered.com/app/3989790/Cranked/
+Steam,PC,492720,Tropico 6,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/492720/Tropico_6/
+Steam,PC,4776500,Carry On Together,6.49,,,,,,https://store.steampowered.com/app/4776500/Carry_On_Together/
+Steam,PC,4533230,Farmed & Dangerous,3.98,5.69,1.71,30.1,,,https://store.steampowered.com/app/4533230/Farmed_Dangerous/
+Steam,PC,2168680,Nuclear Option,17.75,,,,,,https://store.steampowered.com/app/2168680/Nuclear_Option/
+Steam,PC,29720,Guild Wars® Reforged,17.99,,,,,,https://store.steampowered.com/app/29720/Guild_Wars_Reforged/
+Steam,PC,2605790,Deep Rock Galactic: Rogue Core,24.99,,,,,,https://store.steampowered.com/app/2605790/Deep_Rock_Galactic_Rogue_Core/
+Steam,PC,885970,Total War: ROME REMASTERED,24.99,,,,,,https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/
+Steam,PC,4459590,Slotbound,8.19,,,,,,https://store.steampowered.com/app/4459590/Slotbound/
+Steam,PC,5258340,One Million Coins,2.0,,,,,,https://store.steampowered.com/app/5258340/One_Million_Coins/
+Steam,PC,4854120,Ski Lines: Trail Map,9.53,10.59,1.06,10.0,,,https://store.steampowered.com/app/4854120/Ski_Lines_Trail_Map/
+Steam,PC,212500,The Lord of the Rings Online™,0.0,,,,,,https://store.steampowered.com/app/212500/The_Lord_of_the_Rings_Online/
+Steam,PC,1206560,WorldBox - God Simulator,16.75,,,,,,https://store.steampowered.com/app/1206560/WorldBox_God_Simulator/
+Steam,PC,2807960,Battlefield™ 6,59.99,,,,,,https://store.steampowered.com/app/2807960/Battlefield_6/
+Steam,PC,1605220,Dune: Spice Wars,11.8,29.5,17.7,60.0,,,https://store.steampowered.com/app/1605220/Dune_Spice_Wars/
+Steam,PC,2707930,Palia,0.0,,,,,,https://store.steampowered.com/app/2707930/Palia/
+Steam,PC,5343400,Car Flipper,15.99,,,,,,https://store.steampowered.com/app/5343400/Car_Flipper/
+Steam,PC,528740,Operation: New Earth,0.0,,,,,,https://store.steampowered.com/app/528740/Operation_New_Earth/
+Steam,PC,2552430,KINGDOM HEARTS -HD 1.5+2.5 ReMIX-,32.99,,,,,,https://store.steampowered.com/app/2552430/KINGDOM_HEARTS_HD_1525_ReMIX/
+Steam,PC,4251460,Godzilla: Destroy All Monsters Melee Remastered,26.75,,,,,,https://store.steampowered.com/app/4251460/Godzilla_Destroy_All_Monsters_Melee_Remastered/
+Steam,PC,285190,"Warhammer 40,000: Dawn of War III",6.99,34.99,28.0,80.0,,,https://store.steampowered.com/app/285190/Warhammer_40000_Dawn_of_War_III/
+Steam,PC,5455960,Round and Round Inc.,4.19,,,,,,https://store.steampowered.com/app/5455960/Round_and_Round_Inc/
+Steam,PC,2397320,Bus Simulator 27,24.99,,,,,,https://store.steampowered.com/app/2397320/Bus_Simulator_27/
+Steam,PC,552500,Warhammer: Vermintide 2,2.37,23.79,21.42,90.0,,,https://store.steampowered.com/app/552500/Warhammer_Vermintide_2/
+Steam,PC,4358690,Graveyard Keeper 2,22.49,,,,,,https://store.steampowered.com/app/4358690/Graveyard_Keeper_2/
+Steam,PC,2059170,Quasimorph,12.99,19.99,7.0,35.0,,,https://store.steampowered.com/app/2059170/Quasimorph/
+Steam,PC,2369900,Castlevania Dominus Collection,13.99,19.99,6.0,30.0,,,https://store.steampowered.com/app/2369900/Castlevania_Dominus_Collection/
+Steam,PC,1931770,Chants of Sennaar,8.99,17.99,9.0,50.0,,,https://store.steampowered.com/app/1931770/Chants_of_Sennaar/
+Steam,PC,3180070,"No, I'm not a Human",12.79,,,,,,https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
+Steam,PC,2129530,REANIMAL,34.99,,,,,,https://store.steampowered.com/app/2129530/REANIMAL/
+Steam,PC,1369700,Solar Expanse - Space Exploration Manager,11.99,14.99,3.0,20.0,,,https://store.steampowered.com/app/1369700/Solar_Expanse_Space_Exploration_Manager/
+Steam,PC,2489330,Whiskerwood,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/2489330/Whiskerwood/
+Steam,PC,5064340,DinoBones: Tidy Up the Museum,5.29,,,,,,https://store.steampowered.com/app/5064340/DinoBones_Tidy_Up_the_Museum/
+Steam,PC,3478870,GeoGuessr Steam Edition,0.0,,,,,,https://store.steampowered.com/app/3478870/GeoGuessr_Steam_Edition/
+Steam,PC,5569910,Paint the Town,1.79,2.39,0.6,25.1,,,https://store.steampowered.com/app/5569910/Paint_the_Town/
+Steam,PC,3013550,Yu-Gi-Oh! EARLY DAYS COLLECTION,16.49,54.99,38.5,70.0,,,https://store.steampowered.com/app/3013550/YuGiOh_EARLY_DAYS_COLLECTION/
+Steam,PC,1583230,High On Life,7.62,30.49,22.87,75.0,,,https://store.steampowered.com/app/1583230/High_On_Life/
+Steam,PC,611790,House Party,9.44,20.99,11.55,55.0,,,https://store.steampowered.com/app/611790/House_Party/
+Steam,PC,4992070,Sort Them Ducks,5.29,,,,,,https://store.steampowered.com/app/4992070/Sort_Them_Ducks/
+Steam,PC,1963610,Road to Vostok,16.75,,,,,,https://store.steampowered.com/app/1963610/Road_to_Vostok/
+Steam,PC,1601580,Frostpunk 2,37.99,109.23,71.24,65.2,,,https://store.steampowered.com/app/1601580/Frostpunk_2/
+Steam,PC,3710840,House Flipper Remastered Collection,27.29,41.99,14.7,35.0,,,https://store.steampowered.com/app/3710840/House_Flipper_Remastered_Collection/
+Steam,PC,1336490,Against the Storm,4.99,24.99,20.0,80.0,,,https://store.steampowered.com/app/1336490/Against_the_Storm/
+Steam,PC,4066520,Trust Your Gut,8.49,,,,,,https://store.steampowered.com/app/4066520/Trust_Your_Gut/
+Steam,PC,108710,Alan Wake,1.79,11.99,10.2,85.1,,,https://store.steampowered.com/app/108710/Alan_Wake/
+Steam,PC,2825860,The Sinking City 2,28.94,41.35,12.41,30.0,,,https://store.steampowered.com/app/2825860/The_Sinking_City_2/
+Steam,PC,3193990,Trading Kingdom,9.0,10.59,1.59,15.0,,,https://store.steampowered.com/app/3193990/Trading_Kingdom/
+Steam,PC,313690,LEGO® Batman™ 3: Beyond Gotham,3.99,15.99,12.0,75.0,,,https://store.steampowered.com/app/313690/LEGO_Batman_3_Beyond_Gotham/
+Steam,PC,1622130,Our Life: Now & Forever,0.0,,,,,,https://store.steampowered.com/app/1622130/Our_Life_Now_Forever/
+Steam,PC,2808550,Sudden Strike 5,38.49,54.99,16.5,30.0,,,https://store.steampowered.com/app/2808550/Sudden_Strike_5/
+Steam,PC,1432860,Sun Haven,6.29,20.99,14.7,70.0,,,https://store.steampowered.com/app/1432860/Sun_Haven/
+Steam,PC,4412320,Dumb Ways to Build,3.96,6.4,2.44,38.1,,,https://store.steampowered.com/app/4412320/Dumb_Ways_to_Build/
+Steam,PC,1970220,Walk Hero,5.94,6.99,1.05,15.0,,,https://store.steampowered.com/app/1970220/Walk_Hero/
+Steam,PC,2401970,Ace Attorney Investigations Collection,19.78,32.98,13.2,40.0,,,https://store.steampowered.com/app/2401970/Ace_Attorney_Investigations_Collection/
+Steam,PC,3199170,Blood Strike,0.0,,,,,,https://store.steampowered.com/app/3199170/Blood_Strike/
+Steam,PC,2751000,Prince of Persia The Lost Crown,9.99,24.99,15.0,60.0,,,https://store.steampowered.com/app/2751000/Prince_of_Persia_The_Lost_Crown/
+Steam,PC,4921770,MANIC MINER,12.99,,,,,,https://store.steampowered.com/app/4921770/MANIC_MINER/
+Steam,PC,262060,Darkest Dungeon®,2.92,19.49,16.57,85.0,,,https://store.steampowered.com/app/262060/Darkest_Dungeon/
+Steam,PC,5396650,Climbing Gym Manager,14.45,24.09,9.64,40.0,,,https://store.steampowered.com/app/5396650/Climbing_Gym_Manager/
+Steam,PC,493340,Planet Coaster,5.99,29.99,24.0,80.0,,,https://store.steampowered.com/app/493340/Planet_Coaster/
+Steam,PC,2617700,Tinkerlands,6.03,9.29,3.26,35.1,,,https://store.steampowered.com/app/2617700/Tinkerlands/
+Steam,PC,3419910,Light Up The Town,8.31,12.79,4.48,35.0,,,https://store.steampowered.com/app/3419910/Light_Up_The_Town/
+Steam,PC,327030,Worms W.M.D,3.99,19.99,16.0,80.0,,,https://store.steampowered.com/app/327030/Worms_WMD/
+Steam,PC,1718870,Spaceflight Simulator,11.99,,,,,,https://store.steampowered.com/app/1718870/Spaceflight_Simulator/
+Steam,PC,2543830,Way of the Hunter 2,34.99,,,,,,https://store.steampowered.com/app/2543830/Way_of_the_Hunter_2/
+Steam,PC,2967950,The Witch's Bakery,13.59,16.99,3.4,20.0,,,https://store.steampowered.com/app/2967950/The_Witchs_Bakery/
+Steam,PC,3917090,Assetto Corsa Rally,24.99,,,,,,https://store.steampowered.com/app/3917090/Assetto_Corsa_Rally/
+Steam,PC,325610,Total War: ATTILA,15.99,,,,,,https://store.steampowered.com/app/325610/Total_War_ATTILA/
+Steam,PC,460920,Steep™,3.89,25.99,22.1,85.0,,,https://store.steampowered.com/app/460920/Steep/
+Steam,PC,1164940,Trepang2,4.99,24.99,20.0,80.0,,,https://store.steampowered.com/app/1164940/Trepang2/
+Steam,PC,1408230,Walkabout Mini Golf VR,20.99,,,,,,https://store.steampowered.com/app/1408230/Walkabout_Mini_Golf_VR/
+Steam,PC,1798230,ATMOSFAR,22.49,,,,,,https://store.steampowered.com/app/1798230/ATMOSFAR/
+Steam,PC,307960,IL-2 Sturmovik: Battle of Stalingrad,41.99,,,,,,https://store.steampowered.com/app/307960/IL2_Sturmovik_Battle_of_Stalingrad/
+Steam,PC,2964090,World of Warships: Legends,0.0,,,,,,https://store.steampowered.com/app/2964090/World_of_Warships_Legends/
+Steam,PC,247080,Crypt of the NecroDancer,1.27,12.79,11.52,90.1,,,https://store.steampowered.com/app/247080/Crypt_of_the_NecroDancer/
+Steam,PC,2203070,Dragonheir: Silent Gods,0.0,,,,,,https://store.steampowered.com/app/2203070/Dragonheir_Silent_Gods/
+Steam,PC,1343370,Old School RuneScape,0.0,,,,,,https://store.steampowered.com/app/1343370/Old_School_RuneScape/
+Steam,PC,824270,KovaaK's,8.19,17.48,9.29,53.1,,,https://store.steampowered.com/app/824270/KovaaKs/
+Steam,PC,3636930,Professional Ship Simulator,32.99,,,,,,https://store.steampowered.com/app/3636930/Professional_Ship_Simulator/
+Steam,PC,3391450,GORN 2,8.49,16.99,8.5,50.0,,,https://store.steampowered.com/app/3391450/GORN_2/
+Steam,PC,527430,"Warhammer 40,000: Inquisitor - Martyr",4.19,41.99,37.8,90.0,,,https://store.steampowered.com/app/527430/Warhammer_40000_Inquisitor_Martyr/
+Steam,PC,5200620,Dungeonbound,9.69,,,,,,https://store.steampowered.com/app/5200620/Dungeonbound/
+Steam,PC,2069310,RealFlight Evolution,62.79,,,,,,https://store.steampowered.com/app/2069310/RealFlight_Evolution/
+Steam,PC,3606480,Call of Duty®: Black Ops 7,69.99,,,,,,https://store.steampowered.com/app/3606480/Call_of_Duty_Black_Ops_7/
+Steam,PC,1150690,OMORI,15.49,,,,,,https://store.steampowered.com/app/1150690/OMORI/
+Steam,PC,976730,Halo: The Master Chief Collection,39.99,,,,,,https://store.steampowered.com/app/976730/Halo_The_Master_Chief_Collection/
+Steam,PC,4354570,FINAL FANTASY VII REVELATION,59.99,,,,,,https://store.steampowered.com/app/4354570/FINAL_FANTASY_VII_REVELATION/
+Steam,PC,2536520,Diablo II: Resurrected – Infernal Edition,35.99,,,,,,https://store.steampowered.com/app/2536520/Diablo_II_Resurrected_Infernal_Edition/
+Steam,PC,4528040,Sol One,10.99,,,,,,https://store.steampowered.com/app/4528040/Sol_One/
+Steam,PC,1040200,Crime Scene Cleaner,18.19,42.74,24.55,57.4,,,https://store.steampowered.com/app/1040200/Crime_Scene_Cleaner/
+Steam,PC,835570,Conqueror's Blade,0.0,,,,,,https://store.steampowered.com/app/835570/Conquerors_Blade/
+Steam,PC,3846120,MineMogul,10.23,12.79,2.56,20.0,,,https://store.steampowered.com/app/3846120/MineMogul/
+Steam,PC,1203190,Wreckfest 2,29.5,,,,,,https://store.steampowered.com/app/1203190/Wreckfest_2/
+Steam,PC,1875580,Mina the Hollower,17.75,,,,,,https://store.steampowered.com/app/1875580/Mina_the_Hollower/
+Steam,PC,239030,"Papers, Please",8.5,,,,,,https://store.steampowered.com/app/239030/Papers_Please/
+Steam,PC,1737870,REKA,15.99,,,,,,https://store.steampowered.com/app/1737870/REKA/
+Steam,PC,5189950,Winx Club - Moonlight Quest,32.49,,,,,,https://store.steampowered.com/app/5189950/Winx_Club_Moonlight_Quest/
+Steam,PC,2958970,The Thing: Remastered,11.24,24.99,13.75,55.0,,,https://store.steampowered.com/app/2958970/The_Thing_Remastered/
+Steam,PC,2138720,REMATCH,8.39,20.99,12.6,60.0,,,https://store.steampowered.com/app/2138720/REMATCH/
+Steam,PC,4739500,JOHN GLEEP,9.99,,,,,,https://store.steampowered.com/app/4739500/JOHN_GLEEP/
+Steam,PC,1757300,Jump Space,16.75,,,,,,https://store.steampowered.com/app/1757300/Jump_Space/
+Steam,PC,2475490,Mouthwashing,6.59,10.99,4.4,40.0,,,https://store.steampowered.com/app/2475490/Mouthwashing/
+Steam,PC,2239670,Glory To The Heroes™,24.99,,,,,,https://store.steampowered.com/app/2239670/Glory_To_The_Heroes/
+Steam,PC,4995030,Folded Fables: Tidy Up The Dragon Hoard,5.29,,,,,,https://store.steampowered.com/app/4995030/Folded_Fables_Tidy_Up_The_Dragon_Hoard/
+Steam,PC,3920610,FATAL FRAME II: Crimson Butterfly REMAKE,26.99,44.99,18.0,40.0,,,https://store.steampowered.com/app/3920610/FATAL_FRAME_II_Crimson_Butterfly_REMAKE/
+Steam,PC,728880,Overcooked! 2,19.99,39.98,19.99,50.0,,,https://store.steampowered.com/app/728880/Overcooked_2/
+Steam,PC,2429640,Throne and Liberty,0.0,,,,,,https://store.steampowered.com/app/2429640/Throne_and_Liberty/
+Steam,PC,265550,Dead Rising 3 Apocalypse Edition,4.99,24.98,19.99,80.0,,,https://store.steampowered.com/app/265550/Dead_Rising_3_Apocalypse_Edition/
+Steam,PC,1167630,Teardown,25.99,,,,,,https://store.steampowered.com/app/1167630/Teardown/
+Steam,PC,252530,OMSI 2: Steam Edition,24.99,,,,,,https://store.steampowered.com/app/252530/OMSI_2_Steam_Edition/
+Steam,PC,4304060,SONIC PICO PARK,7.99,,,,,,https://store.steampowered.com/app/4304060/SONIC_PICO_PARK/
+Steam,PC,32470,STAR WARS™ Empire at War - Gold Pack,16.75,,,,,,https://store.steampowered.com/app/32470/STAR_WARS_Empire_at_War_Gold_Pack/
+Steam,PC,1486920,Tempest Rising,34.99,,,,,,https://store.steampowered.com/app/1486920/Tempest_Rising/
+Steam,PC,368390,The Darkside Detective,5.39,11.99,6.6,55.0,,,https://store.steampowered.com/app/368390/The_Darkside_Detective/
+Steam,PC,2527160,Desktop Explorer,10.79,14.39,3.6,25.0,,,https://store.steampowered.com/app/2527160/Desktop_Explorer/
+Steam,PC,254700,Resident Evil 4 (2005),3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/254700/Resident_Evil_4_2005/
+Steam,PC,8930,Sid Meier's Civilization® V,19.99,,,,,,https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/
+Steam,PC,4778330,Sardoinky,4.19,,,,,,https://store.steampowered.com/app/4778330/Sardoinky/
+Steam,PC,965580,Root,5.69,11.39,5.7,50.0,,,https://store.steampowered.com/app/965580/Root/
+Steam,PC,1089980,The Henry Stickmin Collection,4.79,11.99,7.2,60.1,,,https://store.steampowered.com/app/1089980/The_Henry_Stickmin_Collection/
+Steam,PC,5066090,Piece and Quiet: A Stained Glass Restoration,8.19,,,,,,https://store.steampowered.com/app/5066090/Piece_and_Quiet_A_Stained_Glass_Restoration/
+Steam,PC,2412960,Breathedge 2,13.31,37.74,24.43,64.7,,,https://store.steampowered.com/app/2412960/Breathedge_2/
+Steam,PC,4042800,Poker Fate - Anime NEEDY GIRL OVERDOSE Collab Now Live!,0.0,,,,,,https://store.steampowered.com/app/4042800/Poker_Fate_Anime_NEEDY_GIRL_OVERDOSE_Collab_Now_Live/
+Steam,PC,2749950,Esports Manager 2026,9.59,15.99,6.4,40.0,,,https://store.steampowered.com/app/2749950/Esports_Manager_2026/
+Steam,PC,2779120,Modulus: Factory Automation,13.99,19.99,6.0,30.0,,,https://store.steampowered.com/app/2779120/Modulus_Factory_Automation/
+Steam,PC,1211020,Wobbly Life,19.99,24.98,4.99,20.0,,,https://store.steampowered.com/app/1211020/Wobbly_Life/
+Steam,PC,1169040,Necesse,8.44,12.99,4.55,35.0,,,https://store.steampowered.com/app/1169040/Necesse/
+Steam,PC,5535320,Tidy Up Christmas Shop,4.07,4.79,0.72,15.0,,,https://store.steampowered.com/app/5535320/Tidy_Up_Christmas_Shop/
+Steam,PC,1857080,The Last Starship,7.99,15.99,8.0,50.0,,,https://store.steampowered.com/app/1857080/The_Last_Starship/
+Steam,PC,230290,Universe Sandbox,26.75,,,,,,https://store.steampowered.com/app/230290/Universe_Sandbox/
+Steam,PC,242760,The Forest,15.49,,,,,,https://store.steampowered.com/app/242760/The_Forest/
+Steam,PC,1857950,VEIN,17.75,,,,,,https://store.steampowered.com/app/1857950/VEIN/
+Steam,PC,2963950,Persona 4 Revival,64.99,,,,,,https://store.steampowered.com/app/2963950/Persona_4_Revival/
+Steam,PC,2230110,Fae Farm,7.99,24.99,17.0,68.0,,,https://store.steampowered.com/app/2230110/Fae_Farm/
+Steam,PC,4199960,The Jackbox Party Pack 12,26.75,,,,,,https://store.steampowered.com/app/4199960/The_Jackbox_Party_Pack_12/
+Steam,PC,4456110,Planet No More,3.67,4.59,0.92,20.0,,,https://store.steampowered.com/app/4456110/Planet_No_More/
+Steam,PC,1331550,Big Ambitions,22.99,,,,,,https://store.steampowered.com/app/1331550/Big_Ambitions/
+Steam,PC,3414580,Forbidden Solitaire,10.14,14.49,4.35,30.0,,,https://store.steampowered.com/app/3414580/Forbidden_Solitaire/
+Steam,PC,996580,Spyro™ Reignited Trilogy,34.99,,,,,,https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/
+Steam,PC,4225980,Trails in the Sky 2nd Chapter,49.99,,,,,,https://store.steampowered.com/app/4225980/Trails_in_the_Sky_2nd_Chapter/
+Steam,PC,1826420,CarX Drift Racing Online 2,20.99,,,,,,https://store.steampowered.com/app/1826420/CarX_Drift_Racing_Online_2/
+Steam,PC,880940,Pummel Party,12.79,,,,,,https://store.steampowered.com/app/880940/Pummel_Party/
+Steam,PC,1003590,Tetris® Effect: Connected,15.49,30.99,15.5,50.0,,,https://store.steampowered.com/app/1003590/Tetris_Effect_Connected/
+Steam,PC,410340,Liftoff®: FPV Drone Racing,16.99,,,,,,https://store.steampowered.com/app/410340/Liftoff_FPV_Drone_Racing/
+Steam,PC,1794680,Vampire Survivors,3.99,,,,,,https://store.steampowered.com/app/1794680/Vampire_Survivors/
+Steam,PC,3948120,Scritchy Scratchy,4.99,,,,,,https://store.steampowered.com/app/3948120/Scritchy_Scratchy/
+Steam,PC,1368140,Corsair Cove,24.49,34.99,10.5,30.0,,,https://store.steampowered.com/app/1368140/Corsair_Cove/
+Steam,PC,4252340,CPM 2,0.0,,,,,,https://store.steampowered.com/app/4252340/CPM_2/
+Steam,PC,383980,Rivals of Aether,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/383980/Rivals_of_Aether/
+Steam,PC,3031880,Car Park Capital,12.41,13.79,1.38,10.0,,,https://store.steampowered.com/app/3031880/Car_Park_Capital/
+Steam,PC,1766060,HumanitZ,10.06,15.49,5.43,35.1,,,https://store.steampowered.com/app/1766060/HumanitZ/
+Steam,PC,3419430,Bongo Cat,0.0,,,,,,https://store.steampowered.com/app/3419430/Bongo_Cat/
+Steam,PC,1296610,Peglin,7.97,13.29,5.32,40.0,,,https://store.steampowered.com/app/1296610/Peglin/
+Steam,PC,1932640,Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars,22.49,44.99,22.5,50.0,,,https://store.steampowered.com/app/1932640/Suikoden_III_HD_Remaster_Gate_Rune_and_Dunan_Unification_Wars/
+Steam,PC,339340,Resident Evil 0,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/339340/Resident_Evil_0/
+Steam,PC,1579880,The Light Brigade: Definitive Edition,8.39,20.99,12.6,60.0,,,https://store.steampowered.com/app/1579880/The_Light_Brigade_Definitive_Edition/
+Steam,PC,2584270,Mortal Shell II,39.99,,,,,,https://store.steampowered.com/app/2584270/Mortal_Shell_II/
+Steam,PC,2225070,Trackmania,0.0,,,,,,https://store.steampowered.com/app/2225070/Trackmania/
+Steam,PC,3758950,Death at Fleming Manor,14.99,,,,,,https://store.steampowered.com/app/3758950/Death_at_Fleming_Manor/
+Steam,PC,206480,Dungeons & Dragons Online®,0.0,,,,,,https://store.steampowered.com/app/206480/Dungeons_Dragons_Online/
+Steam,PC,361420,ASTRONEER,24.99,,,,,,https://store.steampowered.com/app/361420/ASTRONEER/
+Steam,PC,1267910,Melvor Idle,3.4,8.5,5.1,60.0,,,https://store.steampowered.com/app/1267910/Melvor_Idle/
+Steam,PC,1458140,Pacific Drive,14.99,37.49,22.5,60.0,,,https://store.steampowered.com/app/1458140/Pacific_Drive/
+Steam,PC,1066890,Automobilista 2,34.99,,,,,,https://store.steampowered.com/app/1066890/Automobilista_2/
+Steam,PC,2426530,Nova Roma,16.24,24.99,8.75,35.0,,,https://store.steampowered.com/app/2426530/Nova_Roma/
+Steam,PC,5119400,WORKS: Motorsport Factory,15.99,,,,,,https://store.steampowered.com/app/5119400/WORKS_Motorsport_Factory/
+Steam,PC,5204830,Deleted Wiki: Clean Up the Lost Files,3.59,,,,,,https://store.steampowered.com/app/5204830/Deleted_Wiki_Clean_Up_the_Lost_Files/
+Steam,PC,1824220,Chivalry 2,35.99,,,,,,https://store.steampowered.com/app/1824220/Chivalry_2/
+Steam,PC,393080,Call of Duty®: Modern Warfare® Remastered (2017),34.99,,,,,,https://store.steampowered.com/app/393080/Call_of_Duty_Modern_Warfare_Remastered_2017/
+Steam,PC,1778820,TEKKEN 8,34.99,,,,,,https://store.steampowered.com/app/1778820/TEKKEN_8/
+Steam,PC,2062430,BALL x PIT,12.99,,,,,,https://store.steampowered.com/app/2062430/BALL_x_PIT/
+Steam,PC,1750770,Starcom: Unknown Space,8.39,20.99,12.6,60.0,,,https://store.steampowered.com/app/1750770/Starcom_Unknown_Space/
+Steam,PC,1721470,Poppy Playtime,0.0,,,,,,https://store.steampowered.com/app/1721470/Poppy_Playtime/
+Steam,PC,1548850,Six Days in Fallujah,19.79,32.99,13.2,40.0,,,https://store.steampowered.com/app/1548850/Six_Days_in_Fallujah/
+Steam,PC,2840770,Avatar: Frontiers of Pandora™,24.99,,,,,,https://store.steampowered.com/app/2840770/Avatar_Frontiers_of_Pandora/
+Steam,PC,429050,Feed and Grow: Fish,10.99,,,,,,https://store.steampowered.com/app/429050/Feed_and_Grow_Fish/
+Steam,PC,2684630,Endacopia,14.82,,,,,,https://store.steampowered.com/app/2684630/Endacopia/
+Steam,PC,1637320,Dome Keeper,3.74,14.99,11.25,75.1,,,https://store.steampowered.com/app/1637320/Dome_Keeper/
+Steam,PC,234080,Castlevania: Lords of Shadow – Ultimate Edition,3.99,19.99,16.0,80.0,,,https://store.steampowered.com/app/234080/Castlevania_Lords_of_Shadow_Ultimate_Edition/
+Steam,PC,5020760,Kitchen Tidy,3.35,4.19,0.84,20.0,,,https://store.steampowered.com/app/5020760/Kitchen_Tidy/
+Steam,PC,2051620,Enlisted,0.0,,,,,,https://store.steampowered.com/app/2051620/Enlisted/
+Steam,PC,4183130,WE'RE ALL IN!,6.49,,,,,,https://store.steampowered.com/app/4183130/WERE_ALL_IN/
+Steam,PC,3218230,ArcheAge Chronicles,26.99,,,,,,https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/
+Steam,PC,3672400,Farever,13.59,16.99,3.4,20.0,,,https://store.steampowered.com/app/3672400/Farever/
+Steam,PC,2408820,Luma Island,15.99,,,,,,https://store.steampowered.com/app/2408820/Luma_Island/
+Steam,PC,1290000,PowerWash Simulator,19.99,,,,,,https://store.steampowered.com/app/1290000/PowerWash_Simulator/
+Steam,PC,2008920,Lorelei and the Laser Eyes,7.99,19.99,12.0,60.0,,,https://store.steampowered.com/app/2008920/Lorelei_and_the_Laser_Eyes/
+Steam,PC,3504050,Hillthorn,12.99,,,,,,https://store.steampowered.com/app/3504050/Hillthorn/
+Steam,PC,3228590,Deadzone: Rogue,9.99,19.99,10.0,50.0,,,https://store.steampowered.com/app/3228590/Deadzone_Rogue/
+Steam,PC,3393280,Anime Shop Simulator ✨,12.99,,,,,,https://store.steampowered.com/app/3393280/Anime_Shop_Simulator/
+Steam,PC,1217060,Gunfire Reborn,15.49,,,,,,https://store.steampowered.com/app/1217060/Gunfire_Reborn/
+Steam,PC,5460910,Mayday Airways,3.78,4.21,0.43,10.2,,,https://store.steampowered.com/app/5460910/Mayday_Airways/
+Steam,PC,1645820,SurrounDead,9.99,,,,,,https://store.steampowered.com/app/1645820/SurrounDead/
+Steam,PC,887800,Snooker 19,11.99,23.99,12.0,50.0,,,https://store.steampowered.com/app/887800/Snooker_19/
+Steam,PC,3695930,Penguin Colony,10.23,12.79,2.56,20.0,,,https://store.steampowered.com/app/3695930/Penguin_Colony/
+Steam,PC,466560,Northgard: Definitive Edition,8.26,29.5,21.24,72.0,,,https://store.steampowered.com/app/466560/Northgard_Definitive_Edition/
+Steam,PC,2878600,Harry Potter: Quidditch Champions,2.49,24.99,22.5,90.0,,,https://store.steampowered.com/app/2878600/Harry_Potter_Quidditch_Champions/
+Steam,PC,1675830,1000xRESIST,8.37,16.75,8.38,50.0,,,https://store.steampowered.com/app/1675830/1000xRESIST/
+Steam,PC,916440,Anno 1800,49.99,,,,,,https://store.steampowered.com/app/916440/Anno_1800/
+Steam,PC,3058630,Assetto Corsa EVO,32.99,,,,,,https://store.steampowered.com/app/3058630/Assetto_Corsa_EVO/
+Steam,PC,453090,Parkitect,5.94,23.79,17.85,75.0,,,https://store.steampowered.com/app/453090/Parkitect/
+Steam,PC,2615540,VOID/BREAKER,23.99,,,,,,https://store.steampowered.com/app/2615540/VOIDBREAKER/
+Steam,PC,966680,Red Matter,10.99,19.99,9.0,45.0,,,https://store.steampowered.com/app/966680/Red_Matter/
+Steam,PC,2059670,Moss II VR,8.37,16.75,8.38,50.0,,,https://store.steampowered.com/app/2059670/Moss_II_VR/
+Steam,PC,322330,Don't Starve Together,10.99,,,,,,https://store.steampowered.com/app/322330/Dont_Starve_Together/
+Steam,PC,4833220,My Own Hero Party,3.98,5.69,1.71,30.1,,,https://store.steampowered.com/app/4833220/My_Own_Hero_Party/
+Steam,PC,976310,Mortal Kombat 11,3.99,39.99,36.0,90.0,,,https://store.steampowered.com/app/976310/Mortal_Kombat_11/
+Steam,PC,3743790,Thomas & Friends™: Wonders of Sodor,29.99,,,,,,https://store.steampowered.com/app/3743790/Thomas_Friends_Wonders_of_Sodor/
+Steam,PC,4594150,"Sir, We Have an Orc Problem",8.99,,,,,,https://store.steampowered.com/app/4594150/Sir_We_Have_an_Orc_Problem/
+Steam,PC,5536190,Shellcrushers,8.47,10.59,2.12,20.0,,,https://store.steampowered.com/app/5536190/Shellcrushers/
+Steam,PC,1681430,RoboCop: Rogue City,3.99,39.99,36.0,90.0,,,https://store.steampowered.com/app/1681430/RoboCop_Rogue_City/
+Steam,PC,2116120,Incursion Red River,18.48,,,,,,https://store.steampowered.com/app/2116120/Incursion_Red_River/
+Steam,PC,881100,Noita,15.49,,,,,,https://store.steampowered.com/app/881100/Noita/
+Steam,PC,4775410,Jeffrey Eggstein,4.59,,,,,,https://store.steampowered.com/app/4775410/Jeffrey_Eggstein/
+Steam,PC,690790,DiRT Rally 2.0,17.99,,,,,,https://store.steampowered.com/app/690790/DiRT_Rally_20/
+Steam,PC,3935020,Backyard Baseball,25.12,33.5,8.38,25.0,,,https://store.steampowered.com/app/3935020/Backyard_Baseball/
+Steam,PC,3195790,White Knuckle,11.49,,,,,,https://store.steampowered.com/app/3195790/White_Knuckle/
+Steam,PC,3527760,RoboCop: Rogue City - Unfinished Business,7.99,24.99,17.0,68.0,,,https://store.steampowered.com/app/3527760/RoboCop_Rogue_City_Unfinished_Business/
+Steam,PC,3308670,GIRLS' FRONTLINE 2: EXILIUM,0.0,,,,,,https://store.steampowered.com/app/3308670/GIRLS_FRONTLINE_2_EXILIUM/
+Steam,PC,1796470,Haste,9.59,15.99,6.4,40.0,,,https://store.steampowered.com/app/1796470/Haste/
+Steam,PC,4094660,Rivage,13.64,20.99,7.35,35.0,,,https://store.steampowered.com/app/4094660/Rivage/
+Steam,PC,1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,17.99,38.98,20.99,53.8,,,https://store.steampowered.com/app/1184370/Pathfinder_Wrath_of_the_Righteous_Enhanced_Edition/
+Steam,PC,867210,Songs of Conquest,6.74,26.99,20.25,75.0,,,https://store.steampowered.com/app/867210/Songs_of_Conquest/
+Steam,PC,782330,DOOM Eternal,26.99,,,,,,https://store.steampowered.com/app/782330/DOOM_Eternal/
+Steam,PC,2498570,Canvas of Kings,13.5,15.89,2.39,15.0,,,https://store.steampowered.com/app/2498570/Canvas_of_Kings/
+Steam,PC,3008130,Dying Light: The Beast,49.99,,,,,,https://store.steampowered.com/app/3008130/Dying_Light_The_Beast/
+Steam,PC,4075620,Combolands: Roguelike Citybuilder,9.09,,,,,,https://store.steampowered.com/app/4075620/Combolands_Roguelike_Citybuilder/
+Steam,PC,3293010,Easy Delivery Co.,7.69,10.99,3.3,30.0,,,https://store.steampowered.com/app/3293010/Easy_Delivery_Co/
+Steam,PC,1551360,Forza Horizon 5,49.99,,,,,,https://store.steampowered.com/app/1551360/Forza_Horizon_5/
+Steam,PC,3364070,The Jackbox Party Pack 11,26.99,,,,,,https://store.steampowered.com/app/3364070/The_Jackbox_Party_Pack_11/
+Steam,PC,282140,SOMA,4.99,24.99,20.0,80.0,,,https://store.steampowered.com/app/282140/SOMA/
+Steam,PC,815370,Green Hell,2.24,22.49,20.25,90.0,,,https://store.steampowered.com/app/815370/Green_Hell/
+Steam,PC,34330,Total War: SHOGUN 2,24.99,,,,,,https://store.steampowered.com/app/201270/Total_War_SHOGUN_2/
+Steam,PC,2977260,The Guild 1 Remake: Europa 1410,26.75,,,,,,https://store.steampowered.com/app/2977260/The_Guild_1_Remake_Europa_1410/
+Steam,PC,5088440,Rip It! Card Collector,5.69,,,,,,https://store.steampowered.com/app/5088440/Rip_It_Card_Collector/
+Steam,PC,2416450,MOUSE: P.I. For Hire,24.99,,,,,,https://store.steampowered.com/app/2416450/MOUSE_PI_For_Hire/
+Steam,PC,859580,Imperator: Rome,8.74,34.99,26.25,75.0,,,https://store.steampowered.com/app/859580/Imperator_Rome/
+Steam,PC,2414270,Sunderfolk,11.24,44.99,33.75,75.0,,,https://store.steampowered.com/app/2414270/Sunderfolk/
+Steam,PC,236850,Europa Universalis IV,41.99,,,,,,https://store.steampowered.com/app/236850/Europa_Universalis_IV/
+Steam,PC,2975950,Solasta II,33.99,,,,,,https://store.steampowered.com/app/2975950/Solasta_II/
+Steam,PC,1510440,Honeycomb: The World Beyond,17.65,26.75,9.1,34.0,,,https://store.steampowered.com/app/1510440/Honeycomb_The_World_Beyond/
+Steam,PC,4559160,Endless War: Defense,5.51,6.49,0.98,15.1,,,https://store.steampowered.com/app/4559160/Endless_War_Defense/
+Steam,PC,249130,LEGO® Marvel™ Super Heroes,2.99,14.99,12.0,80.1,,,https://store.steampowered.com/app/249130/LEGO_Marvel_Super_Heroes/
+Steam,PC,3596700,TerraTech Legion,4.49,8.99,4.5,50.1,,,https://store.steampowered.com/app/3596700/TerraTech_Legion/
+Steam,PC,214510,LEGO® The Lord of the Rings™,3.19,15.99,12.8,80.1,,,https://store.steampowered.com/app/214510/LEGO_The_Lord_of_the_Rings/
+Steam,PC,1974050,Torchlight: Infinite,0.0,,,,,,https://store.steampowered.com/app/1974050/Torchlight_Infinite/
+Steam,PC,1702010,Sengoku Dynasty,12.49,30.98,18.49,59.7,,,https://store.steampowered.com/app/1702010/Sengoku_Dynasty/
+Steam,PC,2698940,The Crew Motorfest,49.99,,,,,,https://store.steampowered.com/app/2698940/The_Crew_Motorfest/
+Steam,PC,4370210,Split Brain Samsara,6.49,,,,,,https://store.steampowered.com/app/4370210/Split_Brain_Samsara/
+Steam,PC,3589430,Heidi's Legacy: Mountains Calling,11.72,13.79,2.07,15.0,,,https://store.steampowered.com/app/3589430/Heidis_Legacy_Mountains_Calling/
+Steam,PC,5099290,Dub Night Live,2.65,,,,,,https://store.steampowered.com/app/5099290/Dub_Night_Live/
+Steam,PC,12130,Manhunt,2.09,5.99,3.9,65.1,,,https://store.steampowered.com/app/12130/Manhunt/
+Steam,PC,3558600,Leafy Corner,6.79,8.49,1.7,20.0,,,https://store.steampowered.com/app/3558600/Leafy_Corner/
+Steam,PC,2163330,Yet Another Zombie Survivors,7.03,12.79,5.76,45.0,,,https://store.steampowered.com/app/2163330/Yet_Another_Zombie_Survivors/
+Steam,PC,405310,LEGO® MARVEL's Avengers,4.94,32.99,28.05,85.0,,,https://store.steampowered.com/app/405310/LEGO_MARVELs_Avengers/
+Steam,PC,1611910,"Warhammer 40,000: Chaos Gate - Daemonhunters",8.99,44.99,36.0,80.0,,,https://store.steampowered.com/app/1611910/Warhammer_40000_Chaos_Gate_Daemonhunters/
+Steam,PC,2622380,ELDEN RING NIGHTREIGN,34.99,,,,,,https://store.steampowered.com/app/2622380/ELDEN_RING_NIGHTREIGN/
+Steam,PC,1985810,Call of Duty®: Black Ops Cold War,49.99,,,,,,https://store.steampowered.com/app/1985810/Call_of_Duty_Black_Ops_Cold_War/
+Steam,PC,1732190,FATAL FRAME / PROJECT ZERO: Maiden of Black Water,19.79,32.99,13.2,40.0,,,https://store.steampowered.com/app/1732190/FATAL_FRAME_PROJECT_ZERO_Maiden_of_Black_Water/
+Steam,PC,1104380,The Room VR: A Dark Matter,4.49,17.99,13.5,75.0,,,https://store.steampowered.com/app/1104380/The_Room_VR_A_Dark_Matter/
+Steam,PC,2623190,The Elder Scrolls IV: Oblivion Remastered,49.99,,,,,,https://store.steampowered.com/app/2623190/The_Elder_Scrolls_IV_Oblivion_Remastered/
+Steam,PC,109600,Neverwinter,0.0,,,,,,https://store.steampowered.com/app/109600/Neverwinter/
+Steam,PC,4340600,Team Principal: A Racing Manager,13.99,,,,,,https://store.steampowered.com/app/4340600/Team_Principal_A_Racing_Manager/
+Steam,PC,2218750,Halls of Torment,4.11,5.49,1.38,25.1,,,https://store.steampowered.com/app/2218750/Halls_of_Torment/
+Steam,PC,1202130,Starship Troopers: Terran Command,24.99,,,,,,https://store.steampowered.com/app/1202130/Starship_Troopers_Terran_Command/
+Steam,PC,3681010,Nioh 3,64.99,,,,,,https://store.steampowered.com/app/3681010/Nioh_3/
+Steam,PC,1213210,Command & Conquer™ Remastered Collection,17.99,,,,,,https://store.steampowered.com/app/1213210/Command_Conquer_Remastered_Collection/
+Steam,PC,2668000,Wizdom Academy,16.99,,,,,,https://store.steampowered.com/app/2668000/Wizdom_Academy/
+Steam,PC,3500390,Mega Man Star Force Legacy Collection,19.79,32.99,13.2,40.0,,,https://store.steampowered.com/app/3500390/Mega_Man_Star_Force_Legacy_Collection/
+Steam,PC,307690,Sleeping Dogs: Definitive Edition,15.99,,,,,,https://store.steampowered.com/app/307690/Sleeping_Dogs_Definitive_Edition/
+Steam,PC,2488370,Cash Cleaner Simulator,12.56,16.75,4.19,25.0,,,https://store.steampowered.com/app/2488370/Cash_Cleaner_Simulator/
+Steam,PC,2208920,Assassin's Creed Valhalla,49.99,,,,,,https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/
+Steam,PC,3934250,Village in the Shade,49.99,,,,,,https://store.steampowered.com/app/3934250/Village_in_the_Shade/
+Steam,PC,521890,Hello Neighbor,24.99,,,,,,https://store.steampowered.com/app/521890/Hello_Neighbor/
+Steam,PC,368260,Marvel's Midnight Suns,13.99,69.99,56.0,80.0,,,https://store.steampowered.com/app/368260/Marvels_Midnight_Suns/
+Steam,PC,2424010,Parcel Simulator,10.49,14.99,4.5,30.0,,,https://store.steampowered.com/app/2424010/Parcel_Simulator/
+Steam,PC,2646460,Soulmask,24.99,,,,,,https://store.steampowered.com/app/2646460/Soulmask/
+Steam,PC,5529210,Auto Mechanic Tidy Up,3.35,4.19,0.84,20.0,,,https://store.steampowered.com/app/5529210/Auto_Mechanic_Tidy_Up/
+Steam,PC,666150,Prehistoric Kingdom,23.79,,,,,,https://store.steampowered.com/app/666150/Prehistoric_Kingdom/
+Steam,PC,371970,Barony,16.75,,,,,,https://store.steampowered.com/app/371970/Barony/
+Steam,PC,2660460,Aviassembly,8.5,,,,,,https://store.steampowered.com/app/2660460/Aviassembly/
+Steam,PC,2104890,RoadCraft,34.99,,,,,,https://store.steampowered.com/app/2104890/RoadCraft/
+Steam,PC,534380,Dying Light 2 Stay Human: Reloaded Edition,49.99,,,,,,https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/
+Steam,PC,2471100,Unnamed Space Idle,0.0,,,,,,https://store.steampowered.com/app/2471100/Unnamed_Space_Idle/
+Steam,PC,4131730,VHOLUME,6.0,,,,,,https://store.steampowered.com/app/4131730/VHOLUME/
+Steam,PC,3557620,Blue Archive,0.0,,,,,,https://store.steampowered.com/app/3557620/Blue_Archive/
+Steam,PC,1599600,PlateUp!,4.18,16.75,12.57,75.0,,,https://store.steampowered.com/app/1599600/PlateUp/
+Steam,PC,2609610,CONVRGENCE,13.49,22.49,9.0,40.0,,,https://store.steampowered.com/app/2609610/CONVRGENCE/
+Steam,PC,2531310,The Last of Us™ Part II Remastered,39.99,,,,,,https://store.steampowered.com/app/2531310/The_Last_of_Us_Part_II_Remastered/
+Steam,PC,5458160,RIP ME!,2.63,3.29,0.66,20.1,,,https://store.steampowered.com/app/5458160/RIP_ME/
+Steam,PC,2379910,Dystopika,2.94,5.89,2.95,50.1,,,https://store.steampowered.com/app/2379910/Dystopika/
+Steam,PC,1557740,ROUNDS,2.39,4.79,2.4,50.1,,,https://store.steampowered.com/app/1557740/ROUNDS/
+Steam,PC,333420,Cossacks 3,5.09,14.99,9.9,66.0,,,https://store.steampowered.com/app/333420/Cossacks_3/
+Steam,PC,1853440,Tropico 7,44.99,49.99,5.0,10.0,,,https://store.steampowered.com/app/1853440/Tropico_7/
+Steam,PC,235460,METAL GEAR RISING: REVENGEANCE,19.99,,,,,,https://store.steampowered.com/app/235460/METAL_GEAR_RISING_REVENGEANCE/
+Steam,PC,2492670,METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version,26.98,,,,,,https://store.steampowered.com/app/2492670/METAL_GEAR_SOLID_4_Guns_of_the_Patriots_Master_Collection_Version/
+Steam,PC,5239830,Zombie Apocalypse Together,1.97,3.29,1.32,40.1,,,https://store.steampowered.com/app/5239830/Zombie_Apocalypse_Together/
+Steam,PC,4171850,Trees Hate You,6.49,,,,,,https://store.steampowered.com/app/4171850/Trees_Hate_You/
+Steam,PC,5288650,Love Locks,3.59,4.49,0.9,20.0,,,https://store.steampowered.com/app/5288650/Love_Locks/
+Steam,PC,4300090,Neat!,5.45,9.09,3.64,40.0,,,https://store.steampowered.com/app/4300090/Neat/
+Steam,PC,2980270,HackHub - Ultimate Hacker Simulator,10.67,15.25,4.58,30.0,,,https://store.steampowered.com/app/2980270/HackHub_Ultimate_Hacker_Simulator/
+Steam,PC,4160210,The Artisan of Glimmith,8.24,10.99,2.75,25.0,,,https://store.steampowered.com/app/4160210/The_Artisan_of_Glimmith/
+Steam,PC,2938460,Police Chief Simulator,17.39,,,,,,https://store.steampowered.com/app/2938460/Police_Chief_Simulator/
+Steam,PC,2195120,Go-Go Town!,22.99,,,,,,https://store.steampowered.com/app/2195120/GoGo_Town/
+Steam,PC,1857090,Norland,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/1857090/Norland/
+Steam,PC,2742710,Cozy Cleaner,3.14,6.29,3.15,50.1,,,https://store.steampowered.com/app/2742710/Cozy_Cleaner/
+Steam,PC,2523740,DreamWorks Shrek 2 Remastered,24.09,,,,,,https://store.steampowered.com/app/2523740/DreamWorks_Shrek_2_Remastered/
+Steam,PC,4444800,Obey Me! Sinner's Choice: Lucifer,26.75,,,,,,https://store.steampowered.com/app/4444800/Obey_Me_Sinners_Choice_Lucifer/
+Steam,PC,49520,Borderlands 2,19.99,,,,,,https://store.steampowered.com/app/49520/Borderlands_2/
+Steam,PC,541210,Cold Waters,29.99,,,,,,https://store.steampowered.com/app/541210/Cold_Waters/
+Steam,PC,1546400,GigaBash,20.99,,,,,,https://store.steampowered.com/app/1546400/GigaBash/
+Steam,PC,1262350,SIGNALIS,15.99,,,,,,https://store.steampowered.com/app/1262350/SIGNALIS/
+Steam,PC,2340520,Tales of Seikyu,11.99,19.99,8.0,40.0,,,https://store.steampowered.com/app/2340520/Tales_of_Seikyu/
+Steam,PC,3100370,Black Jacket,8.44,12.99,4.55,35.0,,,https://store.steampowered.com/app/3100370/Black_Jacket/
+Steam,PC,667970,VTOL VR,22.99,,,,,,https://store.steampowered.com/app/667970/VTOL_VR/
+Steam,PC,1049410,Superliminal,6.39,15.99,9.6,60.0,,,https://store.steampowered.com/app/1049410/Superliminal/
+Steam,PC,5155360,Hood Warfare 2,5.29,,,,,,https://store.steampowered.com/app/5155360/Hood_Warfare_2/
+Steam,PC,505460,Foxhole,23.79,,,,,,https://store.steampowered.com/app/505460/Foxhole/
+Steam,PC,3204330,County of Fortune,21.99,,,,,,https://store.steampowered.com/app/3204330/County_of_Fortune/
+Steam,PC,3891160,CRYMELIGHT,12.79,15.99,3.2,20.0,,,https://store.steampowered.com/app/3891160/CRYMELIGHT/
+Steam,PC,3884520,Blood: Refreshed Supply™,12.49,24.99,12.5,50.0,,,https://store.steampowered.com/app/3884520/Blood_Refreshed_Supply/
+Steam,PC,1552550,Castlevania Advance Collection,7.99,15.99,8.0,50.0,,,https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/
+Steam,PC,535930,Two Point Hospital,24.99,,,,,,https://store.steampowered.com/app/535930/Two_Point_Hospital/
+Steam,PC,1997040,MARVEL SNAP,0.0,,,,,,https://store.steampowered.com/app/1997040/MARVEL_SNAP/
+Steam,PC,926990,WolfQuest: Anniversary Edition,24.99,,,,,,https://store.steampowered.com/app/926990/WolfQuest_Anniversary_Edition/
+Steam,PC,2780980,LOCKDOWN Protocol,8.5,,,,,,https://store.steampowered.com/app/2780980/LOCKDOWN_Protocol/
+Steam,PC,2186990,Fatekeeper,12.99,,,,,,https://store.steampowered.com/app/2186990/Fatekeeper/
+Steam,PC,2300840,Subliminal,6.8,8.5,1.7,20.0,,,https://store.steampowered.com/app/2300840/Subliminal/
+Steam,PC,2176130,Tower! Simulator 3,46.49,,,,,,https://store.steampowered.com/app/2176130/Tower_Simulator_3/
+Steam,PC,2626940,Life Makeover,0.0,,,,,,https://store.steampowered.com/app/2626940/Life_Makeover/
+Steam,PC,448280,Job Simulator,11.72,16.75,5.03,30.0,,,https://store.steampowered.com/app/448280/Job_Simulator/
+Steam,PC,3754990,GodsArena Online,0.0,,,,,,https://store.steampowered.com/app/3754990/GodsArena_Online/
+Steam,PC,2784470,9 Kings,17.99,,,,,,https://store.steampowered.com/app/2784470/9_Kings/
+Steam,PC,509980,BIGFOOT,17.75,,,,,,https://store.steampowered.com/app/509980/BIGFOOT/
+Steam,PC,2362300,Train Sim World® 4,14.39,23.99,9.6,40.0,,,https://store.steampowered.com/app/2362300/Train_Sim_World_4/
+Steam,PC,3438850,Sledding Game,6.39,,,,,,https://store.steampowered.com/app/3438850/Sledding_Game/
+Steam,PC,805550,Assetto Corsa Competizione,34.99,,,,,,https://store.steampowered.com/app/805550/Assetto_Corsa_Competizione/
+Steam,PC,1118200,People Playground,7.19,,,,,,https://store.steampowered.com/app/1118200/People_Playground/
+Steam,PC,1018010,Castlevania Anniversary Collection,6.39,15.99,9.6,60.0,,,https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/
+Steam,PC,5224820,Tidy Up the Christmas Market,4.79,,,,,,https://store.steampowered.com/app/5224820/Tidy_Up_the_Christmas_Market/
+Steam,PC,4259360,Milki Delivery,5.99,,,,,,https://store.steampowered.com/app/4259360/Milki_Delivery/
+Steam,PC,3097560,Liar's Bar,5.89,,,,,,https://store.steampowered.com/app/3097560/Liars_Bar/
+Steam,PC,1924170,TT Isle Of Man: Ride on the Edge 3,1.99,39.99,38.0,95.0,,,https://store.steampowered.com/app/1924170/TT_Isle_Of_Man_Ride_on_the_Edge_3/
+Steam,PC,1601570,The Alters,29.5,,,,,,https://store.steampowered.com/app/1601570/The_Alters/
+Steam,PC,2608270,Intravenous 2,7.49,14.99,7.5,50.0,,,https://store.steampowered.com/app/2608270/Intravenous_2/
+Steam,PC,939960,Far Cry® New Dawn,37.99,,,,,,https://store.steampowered.com/app/939960/Far_Cry_New_Dawn/
+Steam,PC,352720,The Universim,22.99,,,,,,https://store.steampowered.com/app/352720/The_Universim/
+Steam,PC,397540,Borderlands 3,49.99,,,,,,https://store.steampowered.com/app/397540/Borderlands_3/
+Steam,PC,2131640,METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version,15.99,,,,,,https://store.steampowered.com/app/2131640/METAL_GEAR_SOLID_2_Sons_of_Liberty_Master_Collection_Version/
+Steam,PC,837470,Untitled Goose Game,15.99,,,,,,https://store.steampowered.com/app/837470/Untitled_Goose_Game/
+Steam,PC,4249110,Resident Evil 2 (1998),3.99,7.99,4.0,50.1,,,https://store.steampowered.com/app/4249110/Resident_Evil_2_1998/
+Steam,PC,2526380,Sword of Convallaria,0.0,,,,,,https://store.steampowered.com/app/2526380/Sword_of_Convallaria/
+Steam,PC,2527500,MiSide,12.79,,,,,,https://store.steampowered.com/app/2527500/MiSide/
+Steam,PC,4017880,ANOMALITH,49.99,,,,,,https://store.steampowered.com/app/4017880/ANOMALITH/
+Steam,PC,2478970,Tomb Raider I-III Remastered Starring Lara Croft,24.99,,,,,,https://store.steampowered.com/app/2478970/Tomb_Raider_IIII_Remastered_Starring_Lara_Croft/
+Steam,PC,1067360,Pax Autocratica,24.99,,,,,,https://store.steampowered.com/app/1067360/Pax_Autocratica/
+Steam,PC,4260840,STRANGER THAN HEAVEN,64.99,,,,,,https://store.steampowered.com/app/4260840/STRANGER_THAN_HEAVEN/
+Steam,PC,1817070,Marvel’s Spider-Man Remastered,49.99,,,,,,https://store.steampowered.com/app/1817070/Marvels_SpiderMan_Remastered/
+Steam,PC,4231820,Castlevania: Belmont's Curse,24.98,,,,,,https://store.steampowered.com/app/4231820/Castlevania_Belmonts_Curse/
+Steam,PC,2967990,Train Sim World® 5,19.19,31.99,12.8,40.0,,,https://store.steampowered.com/app/2967990/Train_Sim_World_5/
+Steam,PC,4809710,Paystreak: A Gold Mining Tycoon,8.99,,,,,,https://store.steampowered.com/app/4809710/Paystreak_A_Gold_Mining_Tycoon/
+Steam,PC,1432320,Liftoff®: Micro Drones,15.99,,,,,,https://store.steampowered.com/app/1432320/Liftoff_Micro_Drones/
+Steam,PC,1614550,Astro Colony,8.37,16.75,8.38,50.0,,,https://store.steampowered.com/app/1614550/Astro_Colony/
+Steam,PC,2325290,Sky: Children of the Light,0.0,,,,,,https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/
+Steam,PC,3981100,Leaf it Alone,4.99,,,,,,https://store.steampowered.com/app/3981100/Leaf_it_Alone/
+Steam,PC,1145360,Hades,20.99,,,,,,https://store.steampowered.com/app/1145360/Hades/
+Steam,PC,2066020,Soulstone Survivors,7.79,12.99,5.2,40.0,,,https://store.steampowered.com/app/2066020/Soulstone_Survivors/
+Steam,PC,552100,Brick Rigs,10.65,17.75,7.1,40.0,,,https://store.steampowered.com/app/552100/Brick_Rigs/
+Steam,PC,587430,I Expect You To Die,9.99,19.99,10.0,50.0,,,https://store.steampowered.com/app/587430/I_Expect_You_To_Die/
+Steam,PC,1672970,Minecraft Dungeons,16.74,,,,,,https://store.steampowered.com/app/1672970/Minecraft_Dungeons/
+Steam,PC,3098070,Cinema Simulator 2027,5.99,9.99,4.0,40.0,,,https://store.steampowered.com/app/3098070/Cinema_Simulator_2027/
+Steam,PC,2005010,"Warhammer 40,000: Boltgun",18.99,,,,,,https://store.steampowered.com/app/2005010/Warhammer_40000_Boltgun/
+Steam,PC,5295330,Water TD,8.19,,,,,,https://store.steampowered.com/app/5295330/Water_TD/
+Steam,PC,4080030,The Message from Deep Space,8.5,,,,,,https://store.steampowered.com/app/4080030/The_Message_from_Deep_Space/
+Steam,PC,2445260,Tyr,0.0,,,,,,https://store.steampowered.com/app/2445260/Tyr/
+Steam,PC,1996010,Crow Country,8.37,16.75,8.38,50.0,,,https://store.steampowered.com/app/1996010/Crow_Country/
+Steam,PC,2215430,Ghost of Tsushima DIRECTOR'S CUT,49.99,,,,,,https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/
+Steam,PC,4905780,The Apothecary Diaries: The False Imperial Brother,49.99,,,,,,https://store.steampowered.com/app/4905780/The_Apothecary_Diaries_The_False_Imperial_Brother/
+Steam,PC,2378900,The Coffin of Andy and Leyley,9.99,,,,,,https://store.steampowered.com/app/2378900/The_Coffin_of_Andy_and_Leyley/
+Steam,PC,4560660,Eslabong,13.75,,,,,,https://store.steampowered.com/app/4560660/Eslabong/
+Steam,PC,1569580,Blue Prince,24.99,,,,,,https://store.steampowered.com/app/1569580/Blue_Prince/
+Steam,PC,2701700,Maestro,10.49,20.99,10.5,50.0,,,https://store.steampowered.com/app/2701700/Maestro/
+Steam,PC,470220,UNO,3.43,8.59,5.16,60.1,,,https://store.steampowered.com/app/470220/UNO/
+Steam,PC,268910,Cuphead,14.99,,,,,,https://store.steampowered.com/app/268910/Cuphead/
+Steam,PC,1253920,Rogue Legacy 2,8.39,20.99,12.6,60.0,,,https://store.steampowered.com/app/1253920/Rogue_Legacy_2/
+Steam,PC,3244220,A Game About Digging A Hole™,2.14,4.29,2.15,50.1,,,https://store.steampowered.com/app/3244220/A_Game_About_Digging_A_Hole/
+Steam,PC,4491360,The 7th Guest Remake,8.99,17.99,9.0,50.0,,,https://store.steampowered.com/app/4491360/The_7th_Guest_Remake/
+Steam,PC,55230,Saints Row: The Third,8.79,,,,,,https://store.steampowered.com/app/55230/Saints_Row_The_Third/
+Steam,PC,1139980,Travellers Rest,10.49,14.99,4.5,30.0,,,https://store.steampowered.com/app/1139980/Travellers_Rest/
+Steam,PC,979690,The Ascent,24.99,,,,,,https://store.steampowered.com/app/979690/The_Ascent/
+Steam,PC,768200,Smalland: Survive the Wilds,5.99,29.99,24.0,80.0,,,https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/
+Steam,PC,3489700,Stellar Blade™,59.99,,,,,,https://store.steampowered.com/app/3489700/Stellar_Blade/
+Steam,PC,207490,Rayman® Origins,8.99,,,,,,https://store.steampowered.com/app/207490/Rayman_Origins/
+Steam,PC,1135690,Unpacking,15.49,,,,,,https://store.steampowered.com/app/1135690/Unpacking/
+Steam,PC,55150,"Warhammer 40,000: Space Marine - Anniversary Edition",7.99,31.99,24.0,75.0,,,https://store.steampowered.com/app/55150/Warhammer_40000_Space_Marine_Anniversary_Edition/
+Steam,PC,45740,Dead Rising® 2,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/45740/Dead_Rising_2/
+Steam,PC,4883590,iRacing® Studios NASCAR 26,53.49,,,,,,https://store.steampowered.com/app/4883590/iRacing_Studios_NASCAR_26/
+Steam,PC,4009490,Arctic Drive,15.99,,,,,,https://store.steampowered.com/app/4009490/Arctic_Drive/
+Steam,PC,371660,Far Cry® Primal,6.24,24.99,18.75,75.0,,,https://store.steampowered.com/app/371660/Far_Cry_Primal/
+Steam,PC,4094670,Rayman: 30th Anniversary Edition,17.99,,,,,,https://store.steampowered.com/app/4094670/Rayman_30th_Anniversary_Edition/
+Steam,PC,4406280,the cabin game,11.75,,,,,,https://store.steampowered.com/app/4406280/the_cabin_game/
+Steam,PC,2714620,Duck Detective: The Ghost of Glamping,5.1,8.5,3.4,40.0,,,https://store.steampowered.com/app/2714620/Duck_Detective_The_Ghost_of_Glamping/
+Steam,PC,2647680,ICBM: Escalation,24.99,,,,,,https://store.steampowered.com/app/2647680/ICBM_Escalation/
+Steam,PC,438640,LEGO® STAR WARS™: The Force Awakens,4.94,32.99,28.05,85.0,,,https://store.steampowered.com/app/438640/LEGO_STAR_WARS_The_Force_Awakens/
+Steam,PC,648350,Jurassic World Evolution,6.99,34.99,28.0,80.0,,,https://store.steampowered.com/app/648350/Jurassic_World_Evolution/
+Steam,PC,222480,Resident Evil Revelations,3.99,15.98,11.99,75.0,,,https://store.steampowered.com/app/222480/Resident_Evil_Revelations/
+Steam,PC,640820,Pathfinder: Kingmaker — Enhanced Plus Edition,17.79,,,,,,https://store.steampowered.com/app/640820/Pathfinder_Kingmaker_Enhanced_Plus_Edition/
+Steam,PC,1805110,Solarpunk™,20.7,24.99,4.29,17.2,,,https://store.steampowered.com/app/1805110/Solarpunk/
+Steam,PC,219990,Grim Dawn,22.99,,,,,,https://store.steampowered.com/app/219990/Grim_Dawn/
